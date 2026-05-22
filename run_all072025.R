@@ -266,9 +266,33 @@ r2 <- s2$taxon[!s2$taxon %in% dontRun]
 #  [6] "Vitis munsoniana"                 "Vitis jaegerian
 ## anything that doesn't have a model is failing due to the changes in the grab data functions.,
 
-r3 <- c( "Vitis jaegeriana")
+r3 <- c( "Vitis novogranatensis")
        #   ,"Vitis rufotomentosa",
        # "Vitis novogranatensis","Vitis rubriflora")
+
+species <- c(
+  "Vitis rotundifolia",
+  "Vitis riparia",
+  "Vitis arizonica",
+  "Vitis girdiana",
+  "Vitis rupestris",
+  "Vitis berlandieri",
+  "Vitis bourgaeana",
+  "Vitis cinerea var. cinerea",
+  "Vitis baileyana",
+  "Vitis popenoei",
+  "Vitis lincecumii",
+  "Vitis bloodworthiana",
+  "Vitis peninsularis",
+  "Vitis x doaniana",
+  "Vitis rubriflora",
+  "Vitis rufotomentosa",
+  "Vitis novogranatensis",
+  "Vitis labrusca",
+  "Vitis nesbittiana",
+  "Vitis biformis"
+)
+
 
 j <- "Vitis californica"
 # start of for loop -------------------------------------------------------

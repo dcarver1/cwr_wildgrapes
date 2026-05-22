@@ -74,6 +74,30 @@ dontRun <- c(
 r2 <- s2$taxon[!s2$taxon %in% dontRun]
 r3 <- c("Vitis novogranatensis") # specific target for this run
 
+
+speciesToUpdate <- c(
+  "Vitis rotundifolia",
+  "Vitis riparia",
+  "Vitis arizonica",
+  "Vitis girdiana",
+  "Vitis rupestris",
+  "Vitis berlandieri",
+  "Vitis bourgaeana",
+  "Vitis cinerea var. cinerea",
+  "Vitis baileyana",
+  "Vitis popenoei",
+  "Vitis lincecumii",
+  "Vitis bloodworthiana",
+  "Vitis peninsularis",
+  "Vitis x doaniana",
+  "Vitis rubriflora",
+  "Vitis rufotomentosa",
+  "Vitis novogranatensis",
+  "Vitis labrusca",
+  "Vitis nesbittiana",
+  "Vitis biformis"
+)
+
 # 6. Main Modeling Loop
 for (j in r3) {
   print(paste("Processing:", j))
