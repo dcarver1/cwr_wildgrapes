@@ -1,0 +1,40 @@
+taxon,status,run,pointsMapped,offLand,beyondRule,beyondRule_G,beyondRule_inModel,beyond5km,farthestKm,beyondRule_naturalEarth
+Vitis acerifolia,updated,run10022026_1k,327,0,0,0,0,0,0,0
+Vitis aestivalis,updated,run10192026_1k,4824,10,3,0,0,2,8.5,15
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,339,0,0,0,0,0,0,0
+Vitis aestivalis var. bicolor,updated,run10192026_1k,467,0,0,0,0,0,0,0
+Vitis arizonica,unchanged,run08282025_1k,2425,0,0,0,0,0,0,0
+Vitis baileyana,updated,run10192026_1k,133,0,0,0,0,0,0,0
+Vitis berlandieri,updated,run12012026_1k,440,0,0,0,0,0,0,0
+Vitis biformis,unchanged,run08282025_1k,24,0,0,0,0,0,0,0
+Vitis blancoi,unchanged,run08282025_1k,31,0,0,0,0,0,0,0
+Vitis bloodworthiana,unchanged,run08282025_1k,63,0,0,0,0,0,0,0
+Vitis bourgaeana,unchanged,run08282025_1k,305,6,3,0,0,3,107.6,3
+Vitis californica,unchanged,run08282025_1k,1845,0,0,0,0,0,0,0
+Vitis cinerea,updated,run10192026_1k,1266,1,1,0,0,0,2,1
+Vitis cinerea var. cinerea,updated,run10192026_1k,163,0,0,0,0,0,0,0
+Vitis cinerea var. tomentosa,updated,run10192026_1k,9,0,0,0,0,0,0,0
+Vitis girdiana,unchanged,run08282025_1k,1539,0,0,0,0,0,0,0
+Vitis jaegeriana,unchanged,run08282025_1k,7,0,0,0,0,0,0,0
+Vitis labrusca,updated,run10192026_1k,1755,11,2,0,0,0,2.3,6
+Vitis lincecumii,updated,run10192026_1k,75,0,0,0,0,0,0,0
+Vitis martineziana,updated,run09162026_1k,13,0,0,0,0,0,0,0
+Vitis monticola,unchanged,run08282025_1k,405,0,0,0,0,0,0,0
+Vitis munsoniana,updated,run10192026_1k,68,2,1,0,0,0,3,2
+Vitis mustangensis,updated,run09162026_1k,8088,4,0,0,0,0,0.4,0
+Vitis nesbittiana,unchanged,run08282025_1k,29,0,0,0,0,0,0,0
+Vitis palmata,unchanged,run08282025_1k,191,0,0,0,0,0,0,0
+Vitis peninsularis,unchanged,run08282025_1k,68,0,0,0,0,0,0,0
+Vitis popenoei,updated,run10192026_1k,100,0,0,0,0,0,0,0
+Vitis riparia,updated,run10192026_1k,11853,4,1,0,0,1,5.5,8
+Vitis rotundifolia,updated,run10192026_1k,22064,100,37,0,2,17,38.7,122
+Vitis rubriflora,unchanged,run08282025_1k,3,0,0,0,0,0,0,0
+Vitis rufotomentosa,updated,run11152026_1k,17,0,0,0,0,0,0,0
+Vitis rupestris,unchanged,run08282025_1k,203,0,0,0,0,0,0,0
+Vitis shuttleworthii,updated,run10022026_1k,625,13,6,0,0,3,17.4,9
+Vitis simpsonii,updated,run10192026_1k,339,5,2,0,0,0,4,3
+Vitis tiliifolia,updated,run10222026_1k,1788,14,6,0,2,2,29.8,5
+Vitis vulpina,updated,run10192026_1k,1970,5,3,0,0,2,12.9,8
+Vitis x champinii,updated,run09162026_1k,24,0,0,0,0,0,0,0
+Vitis x doaniana,updated,run09162026_1k,46,0,0,0,0,0,0,0
+Vitis x novae-angliae,updated,run09162026_1k,69,0,0,0,0,0,0,0

@@ -1,0 +1,66 @@
+taxon,longitude,latitude,kmToLand,state,iso3,type,databaseSource,institutionCode,yearRecorded,sourceUniqueID,localityInformation,inModelWithoutRule
+Vitis aestivalis,-81.410021,31.00633,1.68,Georgia,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/28887556,Georgia -- NA,FALSE
+Vitis aestivalis,-89.2654,30.2211,8.47,Mississippi,USA,H,GBIF,US,2014,http://n2t.net/ark:/65665/3179c6419-6e65-4031-88c1-168d34254105,"Mississippi -- Along Rt. 49, 2 mi. S of Hattiesburg.",FALSE
+Vitis aestivalis,-72.38305,41.21055,5.51,Connecticut,USA,H,GBIF,NA,1972,urn:catalog:UConn:CONN:00057637,Connecticut -- Old Saybrook,FALSE
+Vitis bourgaeana,-96,19.596667,35.68,Veracruz,MEX,H,GBIF,USP-IB,2013,https://specieslink.net/guid/7/212069,"Veracruz -- La Mancha, Dunas posteriores presentes no meio da trilha que sai da ponta da praia, após atravessar a floresta.",FALSE
+Vitis bourgaeana,-96,19.354722,14.93,Veracruz,MEX,H,GBIF,SPF,2013,4306709,"Veracruz -- La Mancha, Dunas posteriores presentes no meio da trilha que sai da ponta da praia, após atravessar a floresta.",FALSE
+Vitis bourgaeana,-94.591667,19.508333,107.61,Veracruz de ignacio de la llave,MEX,H,GBIF,UACh,1980,109233d3b9938675833dc8370b645717,"Veracruz de ignacio de la llave -- Jardín Botánico, Fco. Javier Clavijero, mpio. Xalapa.",FALSE
+Vitis cinerea,-81.790205,26.013734,2.04,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/283510627,Florida -- NA,FALSE
+Vitis labrusca,-76.454658,38.48065,2.26,Maryland,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/96160898,Maryland -- NA,FALSE
+Vitis labrusca,-70.11468,41.31079,1.44,Massachusetts,USA,H,GBIF,VT,1909,96f433b8-1e05-4e92-a62b-1fc36f76f8d2,Massachusetts -- NA,FALSE
+Vitis munsoniana,-80.321417,25.174345,2.97,Florida,USA,H,GBIF,VT,1982,7d2cc7b5-0c95-4705-b278-8be628da6e82,"Florida -- Key Largo, coppice along Transylvania Avenue between Rte. 1 and Ocean View Drive, just N of Pennekamp State Park",FALSE
+Vitis riparia,-72.38305,41.21055,5.51,Connecticut,USA,H,GBIF,NA,1940,urn:catalog:UConn:CONN:00172461,Connecticut -- Old Saybrook,FALSE
+Vitis rotundifolia,-81.366667,31.05,3.83,Georgia,USA,H,GBIF,Bioversity,1994,33c5220f-4f5c-4a49-a634-8aae02b5c39b,"Georgia -- Jekyll Island, N end, Maurice Rd, next to state campground",FALSE
+Vitis rotundifolia,-86.480613,30.224489,17.58,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/55514138,Florida -- NA,FALSE
+Vitis rotundifolia,-90.182723,30.264291,11.42,Louisiana,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/85334842,Louisiana -- NA,TRUE
+Vitis rotundifolia,-80.675189,32.173475,2.49,South Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155857443,South Carolina -- NA,FALSE
+Vitis rotundifolia,-87.077339,30.263425,8.54,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/267376828,Florida -- NA,FALSE
+Vitis rotundifolia,-82.733562,28.346182,1.31,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/111985276,Florida -- NA,FALSE
+Vitis rotundifolia,-86.583473,30.212625,19.65,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/55623678,Florida -- NA,FALSE
+Vitis rotundifolia,-80.030587,26.499857,2.07,Florida,USA,H,GBIF,iNaturalist,2011,https://www.inaturalist.org/observations/190377026,Florida -- NA,FALSE
+Vitis rotundifolia,-85.270172,29.643758,4.2,Florida,USA,H,GBIF,iNaturalist,2010,https://www.inaturalist.org/observations/187191618,Florida -- NA,FALSE
+Vitis rotundifolia,-86.867839,30.239231,15.08,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155236280,Florida -- NA,FALSE
+Vitis rotundifolia,-88.659758,30.321883,3.91,Mississippi,USA,H,GBIF,iNaturalist,2012,https://www.inaturalist.org/observations/191335343,Mississippi -- NA,FALSE
+Vitis rotundifolia,-80.028263,26.510831,1.98,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/145348397,Florida -- NA,FALSE
+Vitis rotundifolia,-75.267634,38.133122,1.77,Maryland,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/165604847,Maryland -- NA,FALSE
+Vitis rotundifolia,-81.015101,29.50363,10.69,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/118180851,Florida -- NA,FALSE
+Vitis rotundifolia,-86.595214,30.340164,5.82,Florida,USA,H,GBIF,iNaturalist,2010,https://www.inaturalist.org/observations/186955118,Florida -- NA,FALSE
+Vitis rotundifolia,-85.750745,30.085532,3.99,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/248616955,Florida -- NA,FALSE
+Vitis rotundifolia,-87.40996,30.207537,9.9,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/103838019,Florida -- NA,FALSE
+Vitis rotundifolia,-80.31293,25.191331,2.96,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/213110741,Florida -- NA,FALSE
+Vitis rotundifolia,-88.047057,30.352516,6.15,Alabama,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/48550174,Alabama -- NA,FALSE
+Vitis rotundifolia,-81.797643,26.011151,2.83,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/256099961,Florida -- NA,FALSE
+Vitis rotundifolia,-85.364642,29.616813,5.23,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/90189180,Florida -- NA,FALSE
+Vitis rotundifolia,-82.866317,27.893467,1.23,Florida,USA,H,GBIF,iNaturalist,2005,https://www.inaturalist.org/observations/148227940,Florida -- NA,FALSE
+Vitis rotundifolia,-81.158975,29.76666,8.32,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/253777943,Florida -- NA,FALSE
+Vitis rotundifolia,-86.550328,30.244003,15.83,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/55247625,Florida -- NA,FALSE
+Vitis rotundifolia,-76.787506,34.686218,1.02,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/161232442,North Carolina -- NA,FALSE
+Vitis rotundifolia,-90.153534,30.246909,13.49,Louisiana,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/209532558,Louisiana -- NA,TRUE
+Vitis rotundifolia,-82.51453,27.037162,7.1,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/67869859,Florida -- NA,FALSE
+Vitis rotundifolia,-82.618559,27.896535,1.2,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/68569755,Florida -- NA,FALSE
+Vitis rotundifolia,-82.9112,27.9651,7.3,Florida,USA,H,GBIF,USF,1970,90DD70F3-A084-4E60-BFCF-28009E57804D,"Florida -- Clearwater, Top-of-the-World driving range, FL 588, 1.5 mi. W of US 19.",FALSE
+Vitis rotundifolia,-82.8231,29.0315,3.31,Florida,USA,H,GBIF,USF,1982,A55B4C48-A075-4C0C-A1A2-C0CF7AC027D2,"Florida -- At the end of Buck Head Road, 3.9 mi. NW of the junction with Butler Road; ca. 6 mi. NW of Yankeetown.",FALSE
+Vitis rotundifolia,-81.37,31.05,3.52,Georgia,USA,H,GBIF,NY,1994,11520057-4668-4639-a5aa-4ea0b33998aa,"Georgia -- Jekyll Island, N end, Maurice Rd, next to state campground",FALSE
+Vitis rotundifolia,-76.2777,37.2777,2.58,Virginia,USA,H,GBIF,WILLI,2014,381ca53a-8de4-47c0-a769-be2d106e5b18,Virginia -- College Woods,FALSE
+Vitis rotundifolia,-82.7433,27.3267,11.81,Florida,USA,H,GBIF,USF,1978,5922759D-D02D-47A2-82CF-01C241F33892,"Florida -- 3210 Old Oak Drive, Sarasota.",FALSE
+Vitis rotundifolia,-82.8696,27.9849,3.71,Florida,USA,H,GBIF,USF,1983,AE971913-B622-4B9E-BD4B-7D524FE50684,"Florida -- Moccasin Lake Park, 2750 Park Trail Lane, Clearwater.",FALSE
+Vitis rotundifolia,-80.0063,25.0126,38.66,Florida,USA,H,GBIF,FTG,2005,7F461849-B3CD-4773-9073-8ED55D4109A3,Florida -- FIU preserve,FALSE
+Vitis rotundifolia,-76.217449,37.436473,2.97,Virginia,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/133138654,Virginia -- NA,FALSE
+Vitis rotundifolia,-81.234392,29.86933,3.05,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/219307527,Florida -- NA,FALSE
+Vitis shuttleworthii,-80.2303,25.670773,2.64,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/252771821,Florida -- NA,FALSE
+Vitis shuttleworthii,-80.403242,28.16987,17.44,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/268587165,Florida -- NA,FALSE
+Vitis shuttleworthii,-80.446976,28.181105,13.58,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/175969192,Florida -- NA,FALSE
+Vitis shuttleworthii,-80.524966,28.115758,4.39,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/168121367,Florida -- NA,FALSE
+Vitis shuttleworthii,-82.9633,29.025,10.16,Florida,USA,H,GBIF,MO,2008,urn:catalog:MO:Tropicos:100796122,"Florida -- Citrus Springs area, just south of junction with West Delmore Drive on North Bunny Terrace, accessed west off U.S. 41 (= North Florida Avenue) on W.G. Martinelli Boulevard, on east side of road.",FALSE
+Vitis shuttleworthii,-80.8614,24.7606,4.01,Florida,USA,H,GBIF,US,2012,http://n2t.net/ark:/65665/3432878f9-6501-4fef-9539-13c181f39a48,Florida -- Loop Rd. S of Tamiami Trail.,FALSE
+Vitis simpsonii,-76.26605,37.26605,4.03,Virginia,USA,H,GBIF,WILLI,2014,723529d0-ee22-43c3-b5ed-4516a0d436d0,Virginia -- College Woods; at the stairs from the Amphitheatre at the edge of Lake Matoaka.,FALSE
+Vitis simpsonii,-76.278533,37.278533,2.49,Virginia,USA,H,GBIF,WILLI,2014,6996cd5d-231e-4d36-83f6-8e3f40ffe643,Virginia -- College Woods,FALSE
+Vitis tiliifolia,-86.433333,16.35,2.45,Islas de la Bahía,HND,H,GBIF,MO,1978,urn:catalog:MO:Tropicos:1412132,"Islas de la Bahía -- French Harbour, este de la carretera.",FALSE
+Vitis tiliifolia,-79.87083,9.16944,1.1,Canal Area,PAN,H,GBIF,MO,1934,urn:catalog:MO:Tropicos:101835729,Canal Area -- Barro Colorado Island. Peña Blanca Peninsula,TRUE
+Vitis tiliifolia,-79.85611,9.17166,1.05,Canal Area,PAN,H,GBIF,MO,1970,urn:catalog:MO:Tropicos:1423535,"Canal Area -- Barro Colorado Island. Front Lighthouse #8 [#7], clearing",TRUE
+Vitis tiliifolia,-83.7,22.83,2.46,Pinar del Rio,CUB,H,GBIF,US,1993,http://n2t.net/ark:/65665/3c184befd-58ee-42a2-ba95-9a5f35da8096,"Pinar del Rio -- Prov de Pinar del Río Alturas Pizarrosas del Sur Zona de Pizarras a lo largo de la carr entre Pinar del Río y Vinales, km 12-15",FALSE
+Vitis tiliifolia,-93.119167,18.709444,29.77,Tabasco,MEX,H,GBIF,UJAT,1986,3d3ca6278cf6bdb8ba672160cf08c75b,Tabasco -- La Raya,FALSE
+Vitis tiliifolia,-85.73,10.76,5.5,Guanacaste,CRI,H,GBIF,Museo Nacional de Costa Rica (MNCR),1990,NA,"Guanacaste -- P.N. Rincón de la Vieja Sendero a aguas azufradas, quebrada azufrada arriba.",FALSE
+Vitis vulpina,-76.42596,39.166058,3.17,Maryland,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/99129338,Maryland -- NA,FALSE
+Vitis vulpina,-79.0728,33.3528,7.18,South Carolina,USA,H,GBIF,USCH,1998,5c6e5b38-ff6d-11e2-9beb-001c23ce290f,South Carolina -- Georgetown,FALSE
+Vitis vulpina,-76.10501,37.52137,12.87,Virginia,USA,H,GBIF,MNHN,1916,http://coldb.mnhn.fr/catalognumber/mnhn/p/p02343576,Virginia -- NA,FALSE

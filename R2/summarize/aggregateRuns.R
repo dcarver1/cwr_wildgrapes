@@ -57,8 +57,14 @@ taxonomyUpdateStatus <- local({
     # far-outlying V. berlandieri points (a Missouri Botanical Garden specimen
     # and a Baja California collection; reviewRemovals.R rule 2). Its
     # 2026-10-19 run is superseded; every other taxon is fingerprint-identical
-    # between the two input files.
-    run11132026_1k = "Vitis berlandieri",
+    # between the two input files. That run (run11132026_1k) is itself
+    # superseded by the next entry.
+    # re-run 2026-12-01 on the same input after V. berlandieri received a state
+    # range list: FNA's list for V. cinerea var. helleri, the name FNA treats it
+    # under (Texas, Coahuila, Nuevo León, Tamaulipas), at the reviewer's request
+    # (email of 2026-11-25; project decision 2026-12-01). Records unchanged;
+    # modelled points 515 to 440.
+    run12012026_1k = "Vitis berlandieri",
     # re-run 2026-11-15 on the same input after Maryland was added to the
     # V. rufotomentosa state range list (co-author query of 2026-11-13: C. T.
     # Frye's 2023 Eastern Shore collections, the records that prompted the

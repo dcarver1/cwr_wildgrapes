@@ -182,3 +182,59 @@ paper's methods text has to say differently.
   predicted richness above 0 (maximum 9). The compact 7,900-row table shipped as "sheet 9" in packages before 18 Nov
   came from one of the three WDPA download parts only (`wdpa_1.gpkg`) and is not a published page; the published
   pages 9 and 10 are the all-polygon tables.
+
+## 2026-12-01: V. berlandieri receives a state range list (FNA, under V. cinerea var. helleri)
+
+- **What changed.** The reviewer, checking the corrected maps, pointed to V. berlandieri points outside Texas and
+  north-eastern Mexico and quoted FNA's range for the name FNA treats the taxon under, V. cinerea var. helleri: "Tex.;
+  Mexico (Coahuila, Nuevo León, Tamaulipas)" (email of 2026-11-25). The taxon had run without a list in the published
+  analysis and in the update so far (entries of 2026-10-19, 2026-11-13 and 2026-11-16). That list is now its row in
+  `data/source_data/FNA_stateClassification.csv` (source and date recorded; project decision 2026-12-01) and the taxon
+  was re-run on the same input (`model_data20261113.csv`) as run12012026_1k. The filter code is unchanged. Records are
+  unchanged (1,367; 626 with coordinates), since the state filter acts on the mapped points and not on the record
+  counts; mapped and modelled points 515 to 440 (Texas 383, Tamaulipas 25, Nuevo León 18, Coahuila 14). The 75 points
+  dropped are Jalisco 29, Veracruz 14, San Luis Potosí 7, Michoacán 5, Durango 3, Puebla 3, Querétaro 3, Chihuahua 2,
+  Colima 2, Hidalgo 2, Oklahoma 2 and one each in Chiapas, Nayarit and Zacatecas; none is a germplasm accession (all
+  62 mapped G points are in Texas or the three listed Mexican states). This closes the "still open" item of the
+  2026-11-13 entry. The two records removed by hand on 13 Nov (Missouri Botanical Garden, Baja California) also fall
+  outside the list; their removal rule stays in place, so they remain out of the record count as well.
+- **Effect.** SDM passes the robustness rule (ATAUC 0.96, STAUC 0.016). Natural area 19 to 9 ecoregions; predicted
+  range 251,893 to 166,777 km2 over 7 ecoregions (18 before). Ex situ: SRSex 17.8 (unchanged), GRSex 32.9 to 49.4,
+  ERSex 27.8 to 71.4 (the same germplasm now covers 5 of 7 ecoregions instead of 5 of 18), FCSex 26.2 to 46.2. In
+  situ: SRSin 11.4 to 9.9, GRSin 7.4 to 6.8, ERSin 88.9 to 85.7, FCSin 35.9 to 34.1. FCSc mean 31.0 to 40.2. All
+  three categories stay HP. Against the published table (FCSex 46.7, FCSin 25.8, FCSc mean 36.3, HP) the ex situ
+  score is now nearly unchanged and the in situ score higher.
+- **Methods text affected.** The range-filter sentence: V. berlandieri is filtered with FNA's list for V. cinerea
+  var. helleri. The sentence drafted on 16 Nov for the case "no list is adopted" is no longer needed. The results
+  paragraph on priority categories is unaffected (HP throughout).
+- **Not yet rebuilt.** The aggregate folder, the all-taxa layers, the SI and figure packages, the team status note and
+  the website pages still carry run11132026_1k for this taxon; they are rebuilt once, after the team decides on the
+  ocean rule (trial runs of 2026-12-01, `work2026/geographyFilter/`).
+
+## 2026-12-02: trial of an ocean rule for points in open water (no method change; decision with the partners)
+
+- **What was tried.** A reviewer asked about occurrence points in the sea (email of 2026-11-25). A point outside every
+  state polygon keeps the state written on its record and so passes the state filter. The trial drops a point more
+  than 1 km (geodesic) from the nearest land of the GSHHG 2.3.7 full-resolution shoreline (Wessel and Smith 1996),
+  after the state filter (`R2/dataProcessing/oceanFilter.R`; driver switch `oceanRuleKm`, off by default, which is the
+  published method). 65 points in 11 taxa qualify, none a germplasm accession; 4 carry climate values and reach a
+  model (V. rotundifolia 2, V. tiliifolia 2). The count given on 25 Nov (about 175 to 182 points) used the Natural
+  Earth 1:10m coastline, which omits barrier islands and the Florida Keys.
+- **Runs.** The 11 taxa were run with the rule on as run12012026_ocean_1k, from the same input
+  (`model_data20261113.csv`) and seed as their current results; V. bourgaeana, whose current result is the unseeded
+  published run, also without the rule as run12012026_base_1k. These runs are not registered in
+  `taxonomyUpdateStatus` and feed no table or package. V. rotundifolia was run on 2 Dec: its first attempt ran out
+  of memory because the shoreline layer stayed in the session through variable selection; the driver now reads the
+  layer inside the ocean step and releases it (peak 44 GB of 48 on the repeat).
+- **Effect.** No priority category changes. Seven taxa are identical to the last decimal. Largest change in a final
+  score: V. tiliifolia FCSin 53.61 to 53.54. V. rotundifolia: FCSex 16.96 to 16.95, FCSin 39.31 to 39.29, FCSc mean
+  28.13 to 28.12, modelled range 651,964 to 654,631 km2; its two in-model points are iNaturalist observations 11 and
+  13 km from shore in Lake Pontchartrain. The two V. tiliifolia in-model points are on Barro Colorado Island, Panama,
+  where the shoreline dataset treats Gatun Lake as sea: valid records, to be exempted if the rule is adopted.
+  V. shuttleworthii (FCSin -0.04) and V. labrusca (FCSin +0.005) change although their model points do not: the
+  background sample shifts when the point set changes (the thinning call in `generateModelData()` uses a
+  point-dependent amount of the random stream before the background is drawn).
+- **Status.** Not adopted and not rejected: the assessment for the partners is
+  `work2026/geographyFilter/oceanRuleAssessment_20261201.md` (workbook `oceanRuleEffect_20261201.xlsx`). Both versions
+  of the 11 taxa are kept so either can be built. The rebuild of the aggregate, packages, status note and website
+  waits for that decision.

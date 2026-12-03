@@ -1,0 +1,827 @@
+taxon,status,run,longitude,latitude,state,iso3,type,databaseSource,institutionCode,yearRecorded,sourceUniqueID,kmToLand,kmToLand_naturalEarth,inModel
+Vitis aestivalis,updated,run10192026_1k,-82.3833,26.9667,Florida,USA,H,GBIF,NCU,1958,be77280e-be53-4968-ab9e-d7f89d062248,0.051,0,FALSE
+Vitis aestivalis,updated,run10192026_1k,-80.533222,28.009541,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/74239110,0.053,0,FALSE
+Vitis aestivalis,updated,run10192026_1k,-80.306681,25.61513,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/158645356,0,0.075,FALSE
+Vitis aestivalis,updated,run10192026_1k,-82.735158,27.64323,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/102143435,0,2.126,FALSE
+Vitis aestivalis,updated,run10192026_1k,-87.131535,30.363982,Florida,USA,H,GBIF,iNaturalist,2008,https://www.inaturalist.org/observations/64486992,0,0.505,FALSE
+Vitis aestivalis,updated,run10192026_1k,-82.735134,27.643185,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/175713059,0,2.13,FALSE
+Vitis aestivalis,updated,run10192026_1k,-71.096398,41.51644,Massachusetts,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/7322157,0,0.704,FALSE
+Vitis aestivalis,updated,run10192026_1k,-86.60042,30.417438,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169887081,0,0.181,FALSE
+Vitis aestivalis,updated,run10192026_1k,-88.85807,30.390795,Mississippi,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/208719907,0,1.518,FALSE
+Vitis aestivalis,updated,run10192026_1k,-82.257312,26.686928,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/13766180,0,0.095,FALSE
+Vitis aestivalis,updated,run10192026_1k,-87.129792,30.364125,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/12725161,0,0.534,FALSE
+Vitis aestivalis,updated,run10192026_1k,-87.290576,30.327217,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/229775032,0,0.492,FALSE
+Vitis aestivalis,updated,run10192026_1k,-81.410021,31.00633,Georgia,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/28887556,1.682,2.479,FALSE
+Vitis aestivalis,updated,run10192026_1k,-87.289138,30.328953,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/49834998,0,0.283,FALSE
+Vitis aestivalis,updated,run10192026_1k,-83.031858,29.142838,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/166313680,0.089,0.202,FALSE
+Vitis aestivalis,updated,run10192026_1k,-81.394813,31.13827,Georgia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/215649420,0,0.449,FALSE
+Vitis aestivalis,updated,run10192026_1k,-85.237344,29.67873,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/27286346,0,1.156,FALSE
+Vitis aestivalis,updated,run10192026_1k,-83.067732,29.20681,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/21780392,0,0.561,FALSE
+Vitis aestivalis,updated,run10192026_1k,-82.446953,27.065789,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/71012027,0,0.011,FALSE
+Vitis aestivalis,updated,run10192026_1k,-82.734789,27.642866,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/74049654,0,2.158,FALSE
+Vitis aestivalis,updated,run10192026_1k,-75.827666,36.388267,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/48027268,0.046,0.301,FALSE
+Vitis aestivalis,updated,run10192026_1k,-76.166572,38.898072,Maryland,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/99130306,0.767,0.408,FALSE
+Vitis aestivalis,updated,run10192026_1k,-70.638183,41.354428,Massachusetts,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/122406670,0,0.333,FALSE
+Vitis aestivalis,updated,run10192026_1k,-89.2654,30.2211,Mississippi,USA,H,GBIF,US,2014,http://n2t.net/ark:/65665/3179c6419-6e65-4031-88c1-168d34254105,8.472,9.064,FALSE
+Vitis aestivalis,updated,run10192026_1k,-77.2334,38.6366,Virginia,USA,H,GBIF,US,2007,http://n2t.net/ark:/65665/38c2c36d2-e33b-43ac-8cc6-cacd8866f89e,0.071,0.339,FALSE
+Vitis aestivalis,updated,run10192026_1k,-77.2306,38.6393,Virginia,USA,H,GBIF,US,2007,http://n2t.net/ark:/65665/353330eac-5045-441c-a33d-b259cb7dd883,0,0.533,FALSE
+Vitis aestivalis,updated,run10192026_1k,-77.2317,38.6415,Virginia,USA,H,GBIF,US,2014,http://n2t.net/ark:/65665/33cef2ff0-de52-41ca-b869-be9a73df9d3b,0,0.39,FALSE
+Vitis aestivalis,updated,run10192026_1k,-72.73493,41.264705,Connecticut,USA,H,GBIF,YPM,2003,urn:uuid:15af7f5f-2015-44dd-bf18-70d4a2e26ca0,0,0.712,FALSE
+Vitis aestivalis,updated,run10192026_1k,-72.757495,41.244727,Connecticut,USA,H,GBIF,YPM,1991,urn:uuid:66bde8e9-037d-4046-8583-a94ac20662a3,0,2.95,FALSE
+Vitis aestivalis,updated,run10192026_1k,-82.644414,27.520531,Florida,USA,H,GBIF,UF,2006,3dcd6c05-d545-4aa2-a85b-7ee955ec2036,0,0.479,FALSE
+Vitis aestivalis,updated,run10192026_1k,-73.926804,40.836767,New York,USA,H,GBIF,NY,NA,45ff3e52-0840-41f4-9f09-85d0b7b26649,0,0.111,TRUE
+Vitis aestivalis,updated,run10192026_1k,-74.858148,38.948808,New Jersey,USA,H,GBIF,PH,1918,e4ccba29-28eb-45a8-a7f1-1b2054fd4066,0,0.372,FALSE
+Vitis aestivalis,updated,run10192026_1k,-75.028789,39.194836,New Jersey,USA,H,GBIF,PH,1934,8f3b36d1-fa8b-4d97-ade0-6bb84427a728,0,0.462,FALSE
+Vitis aestivalis,updated,run10192026_1k,-74.76843,39.040577999999996,New Jersey,USA,H,GBIF,PH,1908,a787e613-a7c7-41f2-9a97-c1fb55617bcf,0,0.293,FALSE
+Vitis aestivalis,updated,run10192026_1k,-74.711273,39.126503,New Jersey,USA,H,GBIF,PH,1937,b7c4c43b-d74e-421f-b717-a090da500e4b,0,0.357,FALSE
+Vitis aestivalis,updated,run10192026_1k,-75.474839,39.72903,New Jersey,USA,H,GBIF,PH,1924,d8d042ba-53a4-4288-a055-08582e648e95,0,1.024,TRUE
+Vitis aestivalis,updated,run10192026_1k,-75.11962,39.925946,New Jersey,USA,H,GBIF,PH,1879,b5fbf9f3-5b43-41e6-b633-2afff73a36ff,0,0.377,TRUE
+Vitis aestivalis,updated,run10192026_1k,-75.752524,36.161813,North Carolina,USA,H,GBIF,KU,1970,02ac9b21-59a1-44b4-8de1-16a4dd879422,0,0.593,FALSE
+Vitis aestivalis,updated,run10192026_1k,-78.686555,33.81547,South Carolina,USA,H,GBIF,USCH,2017,e103eeab-c4e8-46f5-b22c-ed653ff95d66,0,0.156,FALSE
+Vitis aestivalis,updated,run10192026_1k,-69.96666,41.83333,Massachusetts,USA,H,GBIF,NA,1975,urn:catalog:UConn:CONN:00172304,0,0.506,TRUE
+Vitis aestivalis,updated,run10192026_1k,-72.38305,41.21055,Connecticut,USA,H,GBIF,NA,1972,urn:catalog:UConn:CONN:00057637,5.51,7.406,FALSE
+Vitis aestivalis,updated,run10192026_1k,-73.05472,40.66777,New York,USA,H,GBIF,NA,1975,urn:catalog:UConn:CONN:00172318,0,0.129,FALSE
+Vitis aestivalis,updated,run10192026_1k,-75.921314,36.598487,Virginia,USA,H,GBIF,WILLI,1950,20046458-46b6-11e5-8c8a-cef45ef6b9ba,0,2.591,FALSE
+Vitis aestivalis,updated,run10192026_1k,-76.539993,37.706121,Virginia,USA,H,GBIF,WILLI,1994,1fa7c2e7-46b6-11e5-8c8a-cef45ef6b9ba,0,0.844,FALSE
+Vitis aestivalis,updated,run10192026_1k,-83.08577,29.12657,Florida,USA,H,GBIF,UF,2004,a717f7f3-7287-4f63-b72b-55f6905db569,0,2.885,FALSE
+Vitis aestivalis,updated,run10192026_1k,-80.6679,24.9844,Florida,USA,H,GBIF,FTG,1942,57E4228F-9AAA-4A4F-BB08-761E73EB6E16,0.119,6.852,FALSE
+Vitis aestivalis,updated,run10192026_1k,-72.727023,41.266697,Connecticut,USA,H,GBIF,YPM,1995,urn:uuid:6db39071-4222-4acb-a389-f92f21dc5435,0,0.306,TRUE
+Vitis aestivalis,updated,run10192026_1k,-75.177132,38.202895,Maryland,USA,H,GBIF,VT,1984,a4ec2eed-37ba-4cff-887d-5a0a10cebd91,0,1.628,FALSE
+Vitis aestivalis,updated,run10192026_1k,-75.754906,36.18364,North Carolina,USA,H,GBIF,ODU,1974,0bfd0e12-ff24-406d-9b17-aad6ff98094d,0,0.012,FALSE
+Vitis aestivalis,updated,run10192026_1k,-77.118333,34.674833,North Carolina,USA,H,GBIF,NCSM,2002,d508cfcb-d8ef-11ea-a93b-06f21c000156,0,1.713,FALSE
+Vitis aestivalis,updated,run10192026_1k,-88.106681,30.418597,Alabama,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/14086876,0,0.37,FALSE
+Vitis aestivalis,updated,run10192026_1k,-87.135,30.363,Florida,USA,H,GBIF,LSU,2005,4a091bb2-27a5-11e3-8d47-005056be0003,0,0.521,FALSE
+Vitis aestivalis,updated,run10192026_1k,-87.298,30.3493,Florida,USA,H,GBIF,LSU,2005,48fdca42-27a5-11e3-8d47-005056be0003,0,0.069,FALSE
+Vitis aestivalis,updated,run10192026_1k,-84.983243,29.725768,Florida,USA,H,GBIF,MO,NA,urn:catalog:MO:Tropicos:1394146,0,0.455,FALSE
+Vitis aestivalis,updated,run10192026_1k,-75.055181,38.539556,Delaware,USA,H,GBIF,CM,1940,8CE095F3-3FE8-4569-B62A-B80A2BB9DE1B,0,0.001,FALSE
+Vitis aestivalis,updated,run10192026_1k,-75.352349,39.848645,Pennsylvania,USA,H,GBIF,CM,1920,DC35DA74-DD51-4303-8ABA-05A8A44C9594,0,0.217,TRUE
+Vitis aestivalis,updated,run10192026_1k,-75.591576,35.883267,North Carolina,USA,H,GBIF,NCSC,2013,a7f0121a-3d3f-4672-a0f8-5536555d9c18,0,0.045,FALSE
+Vitis aestivalis,updated,run10192026_1k,-72.94694,41.27055,Connecticut,USA,H,GBIF,NA,1934,urn:catalog:UConn:CONN:00172268,0,0.064,FALSE
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,-88.106681,30.418597,Alabama,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/14086876,0,0.37,FALSE
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,-87.135,30.363,Florida,USA,H,GBIF,LSU,2005,4a091bb2-27a5-11e3-8d47-005056be0003,0,0.521,FALSE
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,-87.298,30.3493,Florida,USA,H,GBIF,LSU,2005,48fdca42-27a5-11e3-8d47-005056be0003,0,0.069,FALSE
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,-84.983243,29.725768,Florida,USA,H,GBIF,MO,NA,urn:catalog:MO:Tropicos:1394146,0,0.455,FALSE
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,-75.055181,38.539556,Delaware,USA,H,GBIF,CM,1940,8CE095F3-3FE8-4569-B62A-B80A2BB9DE1B,0,0.001,FALSE
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,-75.352349,39.848645,Pennsylvania,USA,H,GBIF,CM,1920,DC35DA74-DD51-4303-8ABA-05A8A44C9594,0,0.217,TRUE
+Vitis aestivalis var. aestivalis,updated,run09162026_1k,-75.591576,35.883267,North Carolina,USA,H,GBIF,NCSC,2013,a7f0121a-3d3f-4672-a0f8-5536555d9c18,0,0.045,FALSE
+Vitis aestivalis var. bicolor,updated,run10192026_1k,-72.94694,41.27055,Connecticut,USA,H,GBIF,NA,1934,urn:catalog:UConn:CONN:00172268,0,0.064,FALSE
+Vitis bourgaeana,unchanged,run08282025_1k,-96.373584,19.60065,Veracruz de ignacio de la llave,MEX,H,GBIF,INECOL,2005,f792d629f4178bdf401cb53da4b9a6d5,0.436,0.479,FALSE
+Vitis bourgaeana,unchanged,run08282025_1k,-96.3786,19.5967,Veracruz,MEX,H,GBIF,US,2013,http://n2t.net/ark:/65665/3305b1e4a-3c09-4573-b40d-24acfafdfac2,0.062,0,FALSE
+Vitis bourgaeana,unchanged,run08282025_1k,-96.373333,19.6,Veracruz de ignacio de la llave,MEX,H,GBIF,INECOL,2005,7738e838b9205150ae37c70378293830,0.506,0.485,FALSE
+Vitis bourgaeana,unchanged,run08282025_1k,-96,19.596667,Veracruz,MEX,H,GBIF,USP-IB,2013,https://specieslink.net/guid/7/212069,35.682,35.425,FALSE
+Vitis bourgaeana,unchanged,run08282025_1k,-96,19.354722,Veracruz,MEX,H,GBIF,SPF,2013,4306709,14.927,19.139,FALSE
+Vitis bourgaeana,unchanged,run08282025_1k,-94.591667,19.508333,Veracruz de ignacio de la llave,MEX,H,GBIF,UACh,1980,109233d3b9938675833dc8370b645717,107.614,108.975,FALSE
+Vitis cinerea,updated,run10192026_1k,-81.790205,26.013734,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/283510627,2.04,4.768,FALSE
+Vitis cinerea,updated,run10192026_1k,-75.755185,36.169608,North Carolina,USA,H,GBIF,GA,1970,a8d87c81-de92-41cc-afd0-c15e8a93f076,0,0.593,FALSE
+Vitis cinerea,updated,run10192026_1k,-75.3683,37.8958,Virginia,USA,H,GBIF,NY,2015,a949ab64-3924-43f2-b918-ca09e0c9c6c5,0,0.036,FALSE
+Vitis cinerea,updated,run10192026_1k,-79.632624,32.889268,South Carolina,USA,H,GBIF,USCH,2017,ef1566b6-6eff-44b3-8e04-7511364799aa,0,0.377,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.098333,38.6825,Maryland,USA,H,GBIF,Bioversity,NA,ab7aa999-a94c-428d-bf54-d0ddab250a1a,0,0.137,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.265278,38.414444,Maryland,USA,H,GBIF,Bioversity,NA,c4666807-4a43-4baf-ae6e-1df70bc18ae3,0,0.456,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.232963,38.647072,Virginia,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/76923670,0,0.088,FALSE
+Vitis labrusca,updated,run10192026_1k,-75.917548,36.669945,Virginia,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/78724237,0,0.249,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.638397,41.353572,Massachusetts,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169495892,0,0.428,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.532265,41.887837,Massachusetts,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/228088948,0.081,0,FALSE
+Vitis labrusca,updated,run10192026_1k,-72.369391,40.993944,New York,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/130527302,0,0.118,FALSE
+Vitis labrusca,updated,run10192026_1k,-72.025838,41.251828,New York,USA,H,GBIF,iNaturalist,2014,https://www.inaturalist.org/observations/51090339,0,0.094,FALSE
+Vitis labrusca,updated,run10192026_1k,-69.797469,43.824016,Maine,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/170252309,0,0.246,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.638742,41.353097,Massachusetts,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/122415434,0,0.48,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.366956,41.690501,Rhode Island,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/170217707,0,0.646,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.859488,41.07257,New York,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/127087856,0,0.04,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.567035,41.424164,Massachusetts,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/50404429,0.05,0.236,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.63772,41.353795,Massachusetts,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/225983440,0,0.404,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.035172,41.488117,Massachusetts,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/282892606,0.053,2.156,FALSE
+Vitis labrusca,updated,run10192026_1k,-72.056917,41.332457,Connecticut,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/262642132,0,0.031,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.053878,38.71067,Virginia,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/7006592,0,0.391,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.255353,41.653159,Rhode Island,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/161490872,0,0.306,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.023866,41.507222,Massachusetts,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/166528691,0,0.354,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.236675,38.637664,Virginia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/170485456,0,0.04,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.638646,41.349129,Massachusetts,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/170840746,0,0.921,FALSE
+Vitis labrusca,updated,run10192026_1k,-76.454658,38.48065,Maryland,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/96160898,2.263,1.68,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.635085,41.35585,Massachusetts,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169787987,0,0.18,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.565863,41.423625,Massachusetts,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/166504634,0.128,0.259,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.572896,41.419413,Massachusetts,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/262777502,0.021,0,FALSE
+Vitis labrusca,updated,run10192026_1k,-76.021461,37.257642,Virginia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169268499,0,0.399,FALSE
+Vitis labrusca,updated,run10192026_1k,-75.076665,38.61161,Delaware,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/130950647,0,0.742,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.949253,41.337835,Connecticut,USA,H,GBIF,USU,1982,USU:UTC:182019,0,0.864,FALSE
+Vitis labrusca,updated,run10192026_1k,-72.453611,40.881667,New York,USA,H,GBIF,MO,1994,urn:catalog:MO:Tropicos:103586736,0,0.067,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.2285,38.6389,Virginia,USA,H,GBIF,US,2014,http://n2t.net/ark:/65665/3bb64169e-e381-4a78-b618-f9e04c98329b,0.176,0.72,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.0983,38.6825,Maryland,USA,H,GBIF,US,1895,http://n2t.net/ark:/65665/32e7f29fc-9b20-40a8-936d-efa3d117f5a7,0,0.134,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.2317,38.6415,Virginia,USA,H,GBIF,US,2014,http://n2t.net/ark:/65665/3a80ce905-60ea-4487-9143-5f348db66ae6,0,0.39,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.2653,38.4144,Maryland,USA,H,GBIF,US,1891,http://n2t.net/ark:/65665/3dd4f1016-78a7-4a35-9379-a862cfe1cf0f,0,0.459,FALSE
+Vitis labrusca,updated,run10192026_1k,-72.757495,41.244727,Connecticut,USA,H,GBIF,YPM,2016,urn:uuid:a7aa1dae-c500-41ef-acdd-6bd4ab654819,0,2.95,FALSE
+Vitis labrusca,updated,run10192026_1k,-73.898747,40.93121,New York,USA,H,GBIF,NY,1906,5c6ed1cc-6775-4e56-b44f-5262ae9516f9,0,0.073,TRUE
+Vitis labrusca,updated,run10192026_1k,-73.845968,40.787601,New York,USA,H,GBIF,NY,1879,3f7df550-da15-4c9d-9f5c-8efba88e9317,0,0.265,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.11468,41.31079,Massachusetts,USA,H,GBIF,VT,1909,96f433b8-1e05-4e92-a62b-1fc36f76f8d2,1.441,1.696,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.39917,41.45972,Rhode Island,USA,H,GBIF,UCR,2003,UCR-BPS-171882,0,0.244,FALSE
+Vitis labrusca,updated,run10192026_1k,-75.456472,39.76493,New Jersey,USA,H,GBIF,PH,1935,1b889e66-193c-416f-abcb-486069db98cb,0,0.533,TRUE
+Vitis labrusca,updated,run10192026_1k,-74.711273,39.126503,New Jersey,USA,H,GBIF,PH,1938,7bc4f782-1017-4a12-8c48-34b52e09a334,0,0.357,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.2322,38.6366,Virginia,USA,H,GBIF,US,2014,http://n2t.net/ark:/65665/36b1fd21b-4a52-4192-9f0b-bb41c1be0ad1,0.08,0.442,FALSE
+Vitis labrusca,updated,run10192026_1k,-75.11962,39.925946,New Jersey,USA,H,GBIF,PH,1841,a2c1af16-64e1-49ab-8277-2aa0e8859b82,0,0.377,TRUE
+Vitis labrusca,updated,run10192026_1k,-74.969342,38.937335,New Jersey,USA,H,GBIF,PH,1952,65cb67f3-1abc-473b-8e4e-8a2b2acdd95f,0,0.124,FALSE
+Vitis labrusca,updated,run10192026_1k,-74.773311,39.080215,New Jersey,USA,H,GBIF,PH,1912,8318c960-9495-48a8-99de-5e6b06fcaa6a,0.013,0,FALSE
+Vitis labrusca,updated,run10192026_1k,-74.76843,39.040577999999996,New Jersey,USA,H,GBIF,PH,1936,34f3ddb1-6a7b-4b88-9744-993e7c7af222,0,0.293,FALSE
+Vitis labrusca,updated,run10192026_1k,-72.65555,41.21138,Connecticut,USA,H,GBIF,NA,1999,urn:catalog:UConn:CONN:00172341,0,5.644,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.24,41.67388,Rhode Island,USA,H,GBIF,NA,1910,urn:catalog:UConn:CONN:00172378,0,0.64,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.6375,43.12916,Maine,USA,H,GBIF,NA,2002,urn:catalog:UConn:CONN:00186243,0,0.252,FALSE
+Vitis labrusca,updated,run10192026_1k,-71.8775,41.33972,Connecticut,USA,H,GBIF,NA,1979,urn:catalog:UConn:CONN:00191466,0,0.168,FALSE
+Vitis labrusca,updated,run10192026_1k,-70.60386,43.16807,Maine,USA,H,GBIF,University of New Hampshire,1926,urn:uuid:90181a87-b6d4-465c-845c-280805e2884c,0,0.822,FALSE
+Vitis labrusca,updated,run10192026_1k,-76.832964,37.940771,Virginia,USA,H,GBIF,WILLI,1950,2017212a-46b6-11e5-8c8a-cef45ef6b9ba,0,0.243,FALSE
+Vitis labrusca,updated,run10192026_1k,-76.207416,39.268,Maryland,USA,H,GBIF,MARY,1965,52a2af50-4aef-485e-baaa-c29af0de0e1d,0.056,0.128,FALSE
+Vitis labrusca,updated,run10192026_1k,-75.119277,39.944768,New Jersey,USA,H,GBIF,BDI,1872,bda2b64a-44bf-4d16-a584-635b7854cef2,0,0.041,TRUE
+Vitis labrusca,updated,run10192026_1k,-76.704332,36.313723,North Carolina,USA,H,GBIF,ODU,1978,c7dcf4b2-e8e2-40c7-8268-31b1f5403db5,0,0.03,FALSE
+Vitis labrusca,updated,run10192026_1k,-77.11245,34.669329,North Carolina,USA,H,GBIF,NCSM,2002,d5090ba9-d8ef-11ea-a93b-06f21c000156,0,1.767,FALSE
+Vitis munsoniana,updated,run10192026_1k,-81.9155,26.5757,Florida,USA,H,GBIF,FTG,1985,4CB1E5AA-EDA0-4228-A2CE-BB094D1668AA,0.9,1.302,TRUE
+Vitis munsoniana,updated,run10192026_1k,-80.321417,25.174345,Florida,USA,H,GBIF,VT,1982,7d2cc7b5-0c95-4705-b278-8be628da6e82,2.973,4.144,FALSE
+Vitis munsoniana,updated,run10192026_1k,-80.468305,25.068127,Florida,USA,H,GBIF,AUA,1987,5eea9fa8-ca62-4e2a-a524-f612cbba0c20,0,0.461,FALSE
+Vitis munsoniana,updated,run10192026_1k,-85.327794,29.685145,Florida,USA,H,GBIF,AUA,2016,b11e7457-c235-4745-96c8-eb1034ac04da,0,0.044,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072031,27.834247,Texas,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/275910466,0,0.238,FALSE
+Vitis mustangensis,updated,run09162026_1k,-95.012303,29.572119,Texas,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/113866416,0,0.013,FALSE
+Vitis mustangensis,updated,run09162026_1k,-96.981696,28.125279,Texas,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/78295776,0,0.539,FALSE
+Vitis mustangensis,updated,run09162026_1k,-94.986507,29.597175,Texas,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/77353525,0,0.144,FALSE
+Vitis mustangensis,updated,run09162026_1k,-96.991934,28.128346,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/162691041,0.015,0.361,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072365,27.834309,Texas,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/288386813,0,0.272,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.168542,27.858862,Texas,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/127984250,0.374,0,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.430192,26.553567,Texas,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/263089985,0,0.095,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072407,27.834337,Texas,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/135160649,0,0.277,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.196258,27.822388,Texas,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/127982538,0,0.537,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072441,27.834346,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169190889,0,0.28,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072316,27.834253,Texas,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/113898389,0,0.266,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072348,27.8343,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/172612604,0,0.27,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.07239,27.834319,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/184400411,0,0.275,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072342,27.834303,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/189041288,0,0.27,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.07234,27.834372,Texas,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/211326430,0,0.271,FALSE
+Vitis mustangensis,updated,run09162026_1k,-96.98177,28.125244,Texas,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/78295485,0,0.54,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072322,27.834217,Texas,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/77158470,0,0.265,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072503,27.834381,Texas,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/274404915,0,0.287,FALSE
+Vitis mustangensis,updated,run09162026_1k,-95.438833,28.861918,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/158074224,0.057,0,FALSE
+Vitis mustangensis,updated,run09162026_1k,-95.066111,29.556944,Texas,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/58368867,0.242,0,TRUE
+Vitis mustangensis,updated,run09162026_1k,-97.072357,27.834294,Texas,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/140905673,0,0.271,FALSE
+Vitis mustangensis,updated,run09162026_1k,-95.016619,29.565573,Texas,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/76644911,0,0.033,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072264,27.834257,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/189698150,0,0.261,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.05243,28.095253,Texas,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/139674243,0,0.082,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072346,27.834292,Texas,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/277620771,0,0.27,FALSE
+Vitis mustangensis,updated,run09162026_1k,-97.072317,27.834281,Texas,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/178635203,0,0.267,FALSE
+Vitis mustangensis,updated,run09162026_1k,-93.61,29.755,Louisiana,USA,H,GBIF,LSU,2004,47491b34-27a5-11e3-8d47-005056be0003,0,0.013,FALSE
+Vitis mustangensis,updated,run09162026_1k,-96.143333,28.627474,Texas,USA,H,GBIF,NY,1983,42f4a81a-7069-42a0-8007-8ad4e755c46d,0,0.093,TRUE
+Vitis mustangensis,updated,run09162026_1k,-97.2774,27.6571,Texas,USA,H,GBIF,PRC,1953,f51cc3e4-bd98-4b01-a697-cf15c1b245d2,0,0.053,FALSE
+Vitis riparia,updated,run10192026_1k,-123.033056,48.591111,Washington,USA,H,GBIF,CPNWH,1996,2abb58e4-3b52-4c56-9209-c8212beb3c0d,0.427,2.344,FALSE
+Vitis riparia,updated,run10192026_1k,-122.348333,47.648333,Washington,USA,H,GBIF,CPNWH,2002,9d6c15b1-fd1b-40e0-ae37-ad0b7b448dc2,0.006,0,TRUE
+Vitis riparia,updated,run10192026_1k,-64.57901,45.817315,New Brunswick,CAN,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/76642258,0,0.974,FALSE
+Vitis riparia,updated,run10192026_1k,-74.019386,40.689396,New York,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/99655535,0,1.08,FALSE
+Vitis riparia,updated,run10192026_1k,-74.523466,45.092012,Ontario,CAN,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/255148055,0,0.154,FALSE
+Vitis riparia,updated,run10192026_1k,-64.577472,45.816817,New Brunswick,CAN,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/56149464,0,1.103,FALSE
+Vitis riparia,updated,run10192026_1k,-74.052291,40.696442,New Jersey,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/58672344,0,0.152,FALSE
+Vitis riparia,updated,run10192026_1k,-74.520958,45.088396,Ontario,CAN,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/255245587,0,0.517,FALSE
+Vitis riparia,updated,run10192026_1k,-73.920806,40.878474,New York,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/157386752,0,0.288,TRUE
+Vitis riparia,updated,run10192026_1k,-74.510713,45.115012,Ontario,CAN,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/106341906,0,0.213,FALSE
+Vitis riparia,updated,run10192026_1k,-70.032333,41.938358,Massachusetts,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/132060363,0,0.118,FALSE
+Vitis riparia,updated,run10192026_1k,-73.925217,40.87685,New York,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/243469927,0,0.003,TRUE
+Vitis riparia,updated,run10192026_1k,-64.578457,45.817145,New Brunswick,CAN,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/135651316,0,1.02,FALSE
+Vitis riparia,updated,run10192026_1k,-74.402299,45.158286,Ontario,CAN,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/270749046,0,1.422,FALSE
+Vitis riparia,updated,run10192026_1k,-74.508123,45.11354,Ontario,CAN,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/100739353,0,0.448,FALSE
+Vitis riparia,updated,run10192026_1k,-74.521104,45.090143,Ontario,CAN,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/194765625,0,0.413,FALSE
+Vitis riparia,updated,run10192026_1k,-70.774373,42.704586,Massachusetts,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/117633343,0,0.829,FALSE
+Vitis riparia,updated,run10192026_1k,-74.511978,45.118286,Ontario,CAN,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/167040268,0,0.034,FALSE
+Vitis riparia,updated,run10192026_1k,-77.2287,38.6376,Virginia,USA,H,GBIF,US,2007,http://n2t.net/ark:/65665/3b71a88cf-f24d-48f1-8ca2-7fb465946db4,0.214,0.725,FALSE
+Vitis riparia,updated,run10192026_1k,-68.200314,44.386791,Maine,USA,H,GBIF,NA,1949,UCJEPS:UC:UC1066457,0,1.223,FALSE
+Vitis riparia,updated,run10192026_1k,-75.352349,39.848645,Pennsylvania,USA,H,GBIF,CM,1920,C7E7331B-7D7C-4626-9081-88A95D40A1B5,0,0.217,TRUE
+Vitis riparia,updated,run10192026_1k,-75.066308,39.973837,New Jersey,USA,H,GBIF,PH,1910,85c6c328-dfdc-47ba-ad16-b41257710ef2,0,0.274,TRUE
+Vitis riparia,updated,run10192026_1k,-75.46858,39.744161,New Jersey,USA,H,GBIF,PH,1935,7836eef1-2b12-4fbe-94a0-e09ed2e55b97,0,0.559,TRUE
+Vitis riparia,updated,run10192026_1k,-72.38305,41.21055,Connecticut,USA,H,GBIF,NA,1940,urn:catalog:UConn:CONN:00172461,5.51,7.406,FALSE
+Vitis riparia,updated,run10192026_1k,-76.76374,37.205888,Virginia,USA,H,GBIF,WILLI,1970,1d9c29f0-46b6-11e5-8c8a-cef45ef6b9ba,0,0.673,FALSE
+Vitis riparia,updated,run10192026_1k,-74.331389,45.196667,Ontario,CAN,H,GBIF,Acadia University,1953,ACAD:34943,0,1.977,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.28,37.613611,Virginia,USA,H,GBIF,Bioversity,NA,d5acbd1e-9398-4f3b-814b-7bd42742230e,0.035,3.432,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.366667,31.05,Georgia,USA,H,GBIF,Bioversity,1994,33c5220f-4f5c-4a49-a634-8aae02b5c39b,3.829,4.713,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.668567,35.925672,North Carolina,USA,H,GBIF,NA,2021,q-10476463835,0.034,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-83.032357,29.143584,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/166313682,0,0.233,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.679849,34.696368,North Carolina,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/8694498,0,0.254,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.815997,34.970695,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/79457254,0,1.954,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.361857,37.939126,Virginia,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/94469049,0,3.072,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-82.694437,27.737837,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/214050061,0.064,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.178842,30.356853,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/49435803,0,0.562,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.198949,37.328489,Virginia,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/112178489,0,0.049,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.830778,36.380288,North Carolina,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/17725822,0,0.646,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.82846,34.700358,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/90035902,0,0.26,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.181618,32.567314,South Carolina,USA,H,GBIF,iNaturalist,2015,http://www.inaturalist.org/observations/1753345,0,0.253,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.148448,25.721991,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/249962623,0,0.816,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.788172,29.693264,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/176794827,0,0.231,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.340788,25.210433,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/82182566,0,0.728,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.365572,29.685805,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/196327175,0,0.044,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.480613,30.224489,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/55514138,17.585,18.541,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.188452,25.784977,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/205552231,0,0.721,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.686562,32.242408,South Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/89654506,0,0.232,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.591382,33.876291,South Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/281504436,0,0.186,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-86.017042,30.282852,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/82019427,0,0.084,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.586647,30.273,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/94170403,0,0.428,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.831658,28.068306,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/103796439,0,5.079,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.53504,25.241152,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/23300199,0,0.583,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-81.873412,26.392713,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/34987571,0,3.011,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.574974,30.294319,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/237747031,0,0.195,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.829604,28.082212,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/80148958,0,4.944,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-83.032769,29.12582,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/189862723,0,1.341,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.359392,37.93998,Virginia,USA,H,GBIF,iNaturalist,2013,http://www.inaturalist.org/observations/409069,0,3.08,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-89.284561,30.306617,Mississippi,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/192772255,0,2.224,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.103506,34.722744,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/231082941,0.135,0.303,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.046957,30.29129,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/91464464,0,0.598,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.750572,34.699283,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/230209217,0,0.325,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.153344,29.708855,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/44605585,0,0.498,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.37105,37.895544,Virginia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/187840318,0,0.139,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.67975,34.699123,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/176400478,0,0.157,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.574455,30.293095,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/69695081,0,0.306,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-90.182723,30.264291,Louisiana,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/85334842,11.422,12.336,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-76.83086,34.698922,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/80678694,0,0.365,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.149613,38.215262,Maryland,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/29532025,0,0.055,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.070242,26.366976,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/212685403,0,0.363,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.355301,37.936584,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/237481951,0,2.606,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-87.580062,30.277753,Alabama,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/269849018,0,0.703,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.077594,30.247285,Alabama,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/285771488,0,0.092,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.629982,30.260965,Alabama,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/279721296,0,0.002,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.68733,27.715736,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/206829208,0,0.052,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.780538,34.697033,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/232780218,0,0.765,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.829281,34.700307,North Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/280793075,0,0.249,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.148736,25.717345,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/157587739,0,0.806,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.839425,29.673251,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/164975731,0,0.302,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.691374,28.908583,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/171739491,0,0.783,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.75592,36.166887,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/120090680,0,0.737,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.047154,30.29125,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/94641602,0,0.61,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.425931,31.015817,Georgia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/153697462,0,1.027,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.151283,25.716442,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/13135142,0,0.554,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.363258,37.938368,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/216801358,0,3.024,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-87.414687,30.300752,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/15179040,0,0.357,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.291016,30.327317,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/193903939,0,0.486,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.675189,32.173475,South Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155857443,2.488,3.332,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.149529,30.323985,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/195428858,0,0.457,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.726209,28.354567,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/282089773,0,0.136,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.300714,30.347993,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/96614842,0,0.152,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.273063,30.322967,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/121659118,0,0.743,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.110244,38.393431,Maryland,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/124112799,0,0.467,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.579196,34.713352,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/231693984,0.049,3.038,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.153301,25.711198,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/279595187,0,0.373,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.625089,27.53258,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/70466004,0,0.308,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.769952,30.369634,Mississippi,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/68335652,0,0.253,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-79.88807,32.684488,South Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/90406984,0.147,0.29,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.511162,30.399603,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/87925573,0,0.757,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.861679,34.692177,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/110839160,0,0.448,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.730233,30.130825,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/90216901,0,0.606,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.046398,30.294526,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/55981278,0,0.255,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.644028,27.52038,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155520015,0,0.474,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.68,34.7,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/59455900,0.05,0.134,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.069193,26.929106,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/168545773,0,1.16,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.68,34.700001,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/78737204,0.05,0.134,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.581703,30.280417,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/219077474,0,0.418,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.351256,27.557823,Florida,USA,H,GBIF,iNaturalist,2011,https://www.inaturalist.org/observations/189816163,0.497,0.411,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.159361,38.206329,Maryland,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/230408312,0,0.432,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.83255,28.080992,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/147243108,0,5.227,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.754158,36.16415,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/247759224,0,0.666,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.335778,29.924413,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/168407795,0,0.073,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.362837,25.1817,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/205661723,0,0.251,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.074582,30.307463,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/53331599,0,0.094,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.077339,30.263425,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/267376828,8.54,8.924,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.360328,37.940595,Virginia,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/33283046,0,3.181,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-75.359581,37.94046,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/236717433,0,3.115,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-86.996445,30.391678,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/112907650,0,0.403,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.173996,30.352631,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/158146354,0,1.039,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.270088,30.32247,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/150203017,0,0.761,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.592645,33.875897,South Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/164462899,0,0.195,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.178436,30.357716,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/68335616,0,0.471,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.98096,37.166193,Virginia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/194558626,0,0.101,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.67827,27.499978,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/147898399,0,0.264,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.58976,30.273456,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/202945900,0,0.212,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.159458,38.206236,Maryland,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/53483681,0,0.435,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.151408,25.715437,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/157582888,0,0.546,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.359924,37.94012,Virginia,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/32992662,0,3.125,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-80.356873,25.191858,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/43774438,0,0.319,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.161417,25.674544,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/136027642,0,0.023,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.921842,36.687954,Virginia,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/62261356,0,0.084,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.937556,26.449683,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/198012081,0,1.177,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.694197,27.737795,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/214051190,0.041,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.72834,35.922361,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/216553385,0.386,1.037,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.043757,30.519978,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155063081,0.008,0.305,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.672875,27.436358,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/19583533,0,0.576,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.685967,32.242563,South Carolina,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/17651186,0,0.289,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.66703,35.988039,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66157215,0,0.17,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-83.065376,29.097326,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/140998986,0,4.135,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.82377,30.23597,Alabama,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/29726615,0,0.089,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-84.746636,29.720925,Florida,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/36986548,0,0.25,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.820732,28.030771,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/108898302,0,3.249,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.888714,29.735547,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/212753598,0,0.058,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.672771,27.436466,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/36021152,0,0.592,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.384766,30.378775,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/85024786,0,0.441,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.733562,28.346182,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/111985276,1.312,1.715,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.747661,29.720132,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/197834928,0,0.259,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.828623,34.699485,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/114752084,0,0.351,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.149807,25.717281,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/195521332,0,0.699,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.928183,35.123764,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/132167899,0,0.128,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.517738,30.304063,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/98483262,0,1.211,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.404458,31.101552,Georgia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/192922752,0,0.047,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.429885,30.698917,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/10669294,0,0.859,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.800624,28.610081,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/196760486,0.549,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.780572,34.696942,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/214428696,0,0.775,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.58204,30.287198,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/253545761,0,0.009,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.080672,26.94967,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/273365449,0,0.104,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.146669,30.324422,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/217911548,0,0.33,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.745612,36.14913,North Carolina,USA,H,GBIF,iNaturalist,2013,http://www.inaturalist.org/observations/345476,0,0.369,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.194597,30.33687,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/127353282,0,0.357,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.180979,32.566286,South Carolina,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/2935481,0,0.3,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.583473,30.212625,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/55623678,19.653,20.539,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.677937,34.698277,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/90105546,0,0.323,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.080458,26.950933,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/273349852,0,0.043,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.690995,27.715428,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/259083848,0,0.411,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.235167,29.681273,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/29509638,0,0.952,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.213597,27.228536,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/245846729,0.029,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.030587,26.499857,Florida,USA,H,GBIF,iNaturalist,2011,https://www.inaturalist.org/observations/190377026,2.066,2.641,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.755048,36.176917,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/177495230,0,0.293,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-83.065955,29.09719,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/141192672,0,4.169,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.53096,27.272464,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/75910234,0.044,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.130372,30.363928,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/12725590,0,0.541,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.937947,26.449924,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/198010347,0,1.172,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.080346,26.948798,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/18899932,0,0.204,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.235947,29.680517,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/139180765,0,1.009,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.270172,29.643758,Florida,USA,H,GBIF,iNaturalist,2010,https://www.inaturalist.org/observations/187191618,4.204,5.127,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.21744,33.913621,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/185410226,0,0.323,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.944442,26.545809,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/186511555,0.261,0.465,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-80.154976,32.572842,South Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/284733277,0.026,0.314,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.681405,34.695414,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/239485767,0,0.313,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.996401,30.391867,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/76338285,0,0.383,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.753288,36.165955,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/227855893,0,0.537,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.829078,34.699417,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/94831291,0,0.349,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.284654,30.48004,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/51841029,0,1.885,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.361883,37.938989,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/222864838,0,3.058,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-84.387492,29.896826,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/28829675,0,1.417,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.867839,30.239231,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155236280,15.082,14.135,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.592453,33.877411,South Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/280010905,0,0.039,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.577477,30.295539,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/238262149,0,1.054,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.055833,26.885938,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/188378676,0,0.271,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.69787,34.69737,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/190117671,0,0.201,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.919495,29.634188,Florida,USA,H,GBIF,iNaturalist,2016,https://www.inaturalist.org/observations/130148243,0,0.276,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.577675,30.293562,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/79390972,0,0.013,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.644653,27.520018,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66635942,0,0.418,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.659758,30.321883,Mississippi,USA,H,GBIF,iNaturalist,2012,https://www.inaturalist.org/observations/191335343,3.907,3.639,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.966272,33.846495,North Carolina,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/14693017,0,0.373,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.688736,33.8148,South Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169762687,0,0.115,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.922607,33.653812,South Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/83264442,0,0.144,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.028263,26.510831,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/145348397,1.984,2.803,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.829102,34.699954,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/114803709,0,0.291,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.487218,30.314928,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/228021319,0,0.75,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.347358,25.207288,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/148232328,0,0.384,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.267634,38.133122,Maryland,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/165604847,1.773,0.931,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.460077,32.326869,South Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169464192,0,0.604,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-89.284364,30.307997,Mississippi,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/233644835,0,2.09,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.535236,33.855833,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/79268944,0,2.143,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.434248,30.498793,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/111652915,0,0.436,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.425574,30.489352,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/150861902,0.022,1.032,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.575942,30.291322,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/69393634,0,0.283,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.576928,30.293822,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/96432430,0,0.061,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.383172,30.380062,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/89637199,0,0.281,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.697582,34.694044,North Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/287124023,0,0.568,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-90.066572,30.352789,Louisiana,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/122986395,0,1.068,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-87.633445,30.258645,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/238270208,0,0.111,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.364006,37.894963,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/245337498,0,0.006,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.14979,25.717334,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/212586670,0,0.7,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.362345,37.938718,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/232504134,0,3.04,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-80.1821,32.56704,South Carolina,USA,H,GBIF,iNaturalist,2015,http://www.inaturalist.org/observations/2491969,0,0.305,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.7621,27.797247,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/65854890,0.33,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.149872,25.720525,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/139044465,0,0.679,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.910614,36.642789,Virginia,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/7271283,0,0.372,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.856392,34.691387,North Carolina,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/22566345,0,0.645,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.627704,28.318173,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/260371044,0,0.888,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.159769,38.206543,Maryland,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/230502703,0,0.475,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.582108,30.280495,Alabama,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66952658,0,0.38,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.360951,37.9408,Virginia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/186784960,0,3.227,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-81.015101,29.50363,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/118180851,10.693,10.961,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.59346,35.261864,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/124417991,0,0.378,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.508828,33.867437,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/86240086,0,1.785,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.678722,34.697492,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155437746,0,0.264,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.816189,34.698211,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/158271880,0,0.631,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.04723,30.291406,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/102110957,0,0.599,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.31141,29.685993,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/192378511,0,0.611,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.678636,27.498209,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/201983982,0,0.419,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.772043,28.107992,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/79510025,0,0.286,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.846292,30.387322,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/242981266,0,0.35,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.149781,25.720978,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/210575047,0,0.686,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.132463,30.362833,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/180374010,0,0.604,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.681164,27.496991,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/144197608,0,0.697,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.820975,30.235612,Alabama,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/49021533,0,0.129,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-85.30182,29.687062,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/239521464,0,0.689,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.181763,32.565739,South Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/97102944,0,0.394,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.586037,30.27932,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/225111394,0,0.12,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-82.771414,27.800577,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/98025719,0.009,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.360115,37.940331,Virginia,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/96438102,0,3.153,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-86.434538,30.500027,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/57046077,0,0.539,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.186038,32.571638,South Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/93731662,0,0.159,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.523588,30.30217,Alabama,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/269351238,0,1.457,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.870147,36.184942,North Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/269759835,0,0.049,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.585563,30.272837,Alabama,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/217853258,0,0.524,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.755219,36.167065,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/177263397,0,0.671,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.512597,30.396033,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/122418414,0,1.061,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.576545,30.29363,Alabama,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/268935439,0,0.103,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.143478,38.236065,Maryland,USA,H,GBIF,iNaturalist,2011,https://www.inaturalist.org/observations/57659090,0,0.452,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.14891,25.722162,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/24347676,0,0.769,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.823053,34.695113,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/239665495,0,0.909,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.686713,32.24243,South Carolina,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/11293425,0,0.222,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.360282,37.940343,Virginia,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/94869777,0,3.159,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-81.449612,30.80672,Georgia,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/121869838,0,0.302,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-79.899414,32.752327,South Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/183997558,0,0.315,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.135766,25.914046,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/91687788,0.091,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.103172,26.136756,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/157262709,0,0.048,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.512131,33.866557,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/177826421,0,1.771,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.789807,36.2569,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/249414265,0,0.154,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.83098,36.389675,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/60764512,0,0.585,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.578255,27.313347,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/20304155,0,1.64,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.488065,37.042625,Virginia,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/23917439,0,0.115,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.182158,32.56697,South Carolina,USA,H,GBIF,iNaturalist,2015,http://www.inaturalist.org/observations/2395322,0,0.315,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.577635,27.589054,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/178837482,0,0.017,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.644161,27.521179,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/101279621,0,0.555,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.301697,29.686895,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/78650065,0,0.707,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.787208,28.15397,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/217210408,0,0.081,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.44144,27.055188,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/194845873,0,0.049,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.745968,25.949122,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/108477521,0,0.524,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.497467,27.207222,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/68456018,0,0.207,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.595214,30.340164,Florida,USA,H,GBIF,iNaturalist,2010,https://www.inaturalist.org/observations/186955118,5.82,6.328,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.130761,30.363623,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/32562917,0,0.563,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.824632,30.236115,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/237926657,0,0.073,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-87.174011,30.352615,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/158147341,0,1.037,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.06944,26.379061,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/158140417,0,0.41,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.19294,25.461668,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/68128809,0,0.055,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.43294,31.021086,Georgia,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/10695559,0,0.508,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.285711,29.885345,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/183715977,0.007,0,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-80.154358,25.712725,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/190269114,0,0.261,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.750745,30.085532,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/248616955,3.995,5.97,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.40996,30.207537,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/103838019,9.903,10.59,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.414856,30.302602,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/172993357,0,0.152,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.149269,25.719238,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/286007142,0,0.745,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.047253,30.291463,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/95090928,0,0.594,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.33206,27.504952,Florida,USA,H,GBIF,iNaturalist,2011,https://www.inaturalist.org/observations/189490665,0.241,0.805,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.140958,30.334051,Florida,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/3280753,0,0.357,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.494675,27.202406,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/217488280,0,0.046,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.143425,34.674957,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/156772916,0,0.431,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.181563,32.566472,South Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/287198714,0,0.32,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.31293,25.191331,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/213110741,2.956,4.242,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.151542,25.717012,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/149009071,0,0.526,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.630473,27.534519,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/204091369,0,0.75,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.906813,33.667745,South Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/212364331,0,0.15,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.584725,30.271505,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/102980754,0,0.676,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.74312,29.721928,Florida,USA,H,GBIF,iNaturalist,2015,http://www.inaturalist.org/observations/1891482,0,0.372,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.162473,38.206032,Maryland,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/79704888,0.011,0.657,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.830118,34.700245,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/158844271,0,0.238,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.734169,36.073075,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/223372004,0,0.355,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.883415,30.375221,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/168476863,0.044,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.561212,30.29683,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/97045891,0,1.194,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.676528,28.005738,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/38653677,0,0.141,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.159286,32.568141,South Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/222652615,0.081,0.415,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.776987,28.113414,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/169370211,0,0.407,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.047057,30.352516,Alabama,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/48550174,6.155,6.778,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.678283,27.498396,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/204552321,0,0.379,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.222341,26.656104,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/37270927,0,1.507,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.771613,28.108689,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/172258662,0,0.211,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.801195,28.072686,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/10164329,0.281,2.114,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.689131,34.695796,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/164295181,0,0.319,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.631482,27.717997,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/253921651,0.079,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.587258,30.272803,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/84641447,0,0.399,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.10527,30.312349,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/98279909,0,0.443,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.778659,28.113664,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/35545257,0,0.535,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.87542,34.688705,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/74837514,0,0.535,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.983009,37.166733,Virginia,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/115424230,0,0.226,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.138108,30.319605,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/186628339,0,0.6,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.644012,27.520405,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/196163018,0,0.477,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.550596,37.302213,Virginia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/165788126,0,0.113,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.510888,33.866823,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/46519687,0,1.783,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.797643,26.011151,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/256099961,2.833,5.522,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.966771,26.463404,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66713587,0,1.26,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.834572,36.393056,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/248611501,0,0.877,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.668557,35.990036,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/101106469,0,0.15,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.690978,35.027968,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/179438286,0,0.63,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.364642,29.616813,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/90189180,5.23,7.076,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.824058,30.2361,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/100140238,0,0.075,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-86.092617,30.309023,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/15746357,0,0.438,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.623651,27.532688,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/70448802,0,0.251,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.142167,26.693908,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/52735843,0,0.069,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.535431,33.856,North Carolina,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/67837733,0,2.119,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.803754,28.898243,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/88619414,0,0.026,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.678241,27.49799,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66835704,0,0.406,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.75497,28.73745,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/203606249,0,0.328,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.148199,25.72349,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/249963113,0,0.835,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.83145,36.377247,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/91529790,0,0.732,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.626625,27.533913,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/22645176,0,0.51,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.127475,30.364771,Florida,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/3253332,0,0.525,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.003661,34.700558,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/52420928,0,0.299,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.591431,33.876414,South Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/100652273,0,0.172,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-82.866317,27.893467,Florida,USA,H,GBIF,iNaturalist,2005,https://www.inaturalist.org/observations/148227940,1.234,1.061,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.556862,30.298758,Alabama,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/209486864,0,1.446,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.568028,27.279276,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/195288525,0,0.611,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.830746,26.290573,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/126955564,0.05,0.877,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.767778,30.369444,Mississippi,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/51529107,0,0.143,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.151243,25.716535,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/24433216,0,0.558,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.164787,38.208682,Maryland,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/51530048,0,0.974,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.892664,34.727562,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/58975147,0,1.257,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.290753,30.326337,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/228267002,0,0.591,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.211685,27.194397,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/153254383,0,0.174,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.047169,30.291402,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/72119133,0,0.596,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.055695,26.885712,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155213525,0,0.279,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.915785,36.672703,Virginia,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/134810292,0,0.022,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.660365,34.368936,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/51628026,0,1.077,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.574825,35.940944,North Carolina,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/4070976,0,0.026,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-79.888014,32.684511,South Carolina,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/14918876,0.149,0.291,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.457083,27.875447,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/75301160,0,0.079,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.591274,30.274126,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/42109234,0,0.036,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.052419,38.472106,Delaware,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/233918387,0.029,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.537137,33.856166,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/147798890,0,2.047,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.148514,25.722382,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/77532233,0,0.808,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.158975,29.76666,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/253777943,8.325,8.328,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.168275,30.45517,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/101913485,0,0.033,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.356331,25.191828,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/174788144,0,0.37,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.933159,30.232544,Alabama,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/165140221,0,0.089,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.140945,30.257706,Alabama,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/171220847,0.032,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.047237,30.291443,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/109486590,0,0.595,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.234771,38.64466,Virginia,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/8070818,0,0.025,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.761458,30.411417,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/90162370,0,0.37,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.978889,37.160801,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/221850453,0,0.251,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.870208,36.184903,North Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/269760020,0,0.055,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.834656,36.390076,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/134418510,0,0.91,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.45707,30.389125,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/86762268,0,0.096,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.808875,30.395894,Mississippi,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/201746154,0,0.204,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.30203,29.68812,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/194374943,0,0.572,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.550328,30.244003,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/55247625,15.828,16.864,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.631613,27.533087,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/130991775,0,0.663,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.589142,33.876732,South Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/95792791,0,0.199,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-75.756225,36.176706,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/240515586,0,0.4,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.574425,30.293105,Alabama,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/137653642,0,0.308,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.171713,32.566428,South Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/123272016,0,0.199,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.069405,26.926137,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/210436967,0,0.886,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.414422,30.300741,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/220674601,0,0.363,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.050139,30.296108,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66589112,0,0.267,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.535438,33.85585,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/233001750,0,2.135,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.678929,34.698022,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/81045348,0,0.233,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.290538,30.328253,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/231296961,0,0.377,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.442214,27.056562,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/160336113,0,0.049,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.079765,26.951187,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/212987276,0,0.088,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.870117,36.184922,North Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/275559992,0,0.047,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.679329,30.229965,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/54889806,0,0.125,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.7774,26.071912,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/83349456,0,0.618,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-87.270072,30.322467,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/203850020,0,0.761,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.791175,26.710333,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/206233261,0,0.087,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-76.678734,34.697853,North Carolina,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/6707773,0,0.253,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.183917,32.568611,South Carolina,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/3036789,0,0.284,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.833461,26.300175,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/17379663,0,0.607,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.98473,37.166731,Virginia,USA,H,GBIF,iNaturalist,2012,http://www.inaturalist.org/observations/114437,0,0.357,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.787506,34.686218,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/161232442,1.019,2.009,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.801695,34.225893,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/182096116,0.056,0.638,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.829681,28.066437,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/150240421,0,4.876,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.790948,34.696737,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/166653397,0,0.864,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.678305,27.498092,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/112028213,0,0.403,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.363871,25.180973,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/205662998,0,0.185,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.77021,28.106798,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/270842605,0,0.196,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.911688,29.064997,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/239283695,0,0.464,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.520759,30.306576,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/207823603,0,1.614,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-90.153534,30.246909,Louisiana,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/209532558,13.488,15.064,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-81.530426,24.667941,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/268401835,0,0.219,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.775605,28.855847,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/257995641,0,0.017,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.148321,25.723524,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/249962652,0,0.822,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.920833,29.633333,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/73162662,0,0.293,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.827872,34.699313,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/133751567,0,0.386,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.51453,27.037162,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/67869859,7.099,7.42,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.823714,30.235944,Alabama,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/42107485,0,0.092,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-87.523658,30.302175,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/85888994,0,1.462,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.082036,26.948635,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/18952077,0,0.164,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.587455,30.272442,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/72772124,0,0.417,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.130639,30.364199,Florida,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/3253964,0,0.505,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.830887,28.074011,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/131635957,0,5.03,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.073432,30.300591,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/53537875,0,0.791,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.14787,30.323225,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/204975913,0,0.491,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.581266,30.28039,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/230370535,0,0.455,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.820659,28.029461,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/165884156,0,3.212,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.716125,34.706207,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/151039976,0.183,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.143913,34.671337,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/93367850,0,0.762,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.148766,30.324029,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/195432135,0,0.431,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.618559,27.896535,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/68569755,1.202,1.064,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.356475,25.191842,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/43209160,0,0.356,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.669861,38.625915,Maryland,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/277116687,0,0.233,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.364642,25.178153,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/146661028,0,0.032,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.58058,27.588708,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/67020387,0,0.149,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.690969,27.715405,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/159255415,0,0.409,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.151397,25.716875,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/59682359,0,0.541,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.819113,30.235292,Alabama,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/8491169,0,0.165,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-87.523888,30.301953,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/219473040,0,1.458,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.830401,28.06408,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/214936054,0,4.935,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.878483,30.219668,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/43084670,0,0.26,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.152572,30.324442,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/109728247,0,0.494,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.127674,30.364738,Florida,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/3257025,0,0.523,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.538947,34.428903,North Carolina,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/7689832,0,0.571,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.829094,34.699925,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/114868032,0,0.294,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.886902,29.654144,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/123632720,0,0.381,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.047256,30.29145,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/91452712,0,0.595,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.678292,27.498161,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/195859598,0,0.397,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.880862,34.727523,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/44924817,0,1.177,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-79.90007,32.751705,South Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/183080795,0,0.223,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.962384,34.674782,North Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/282893247,0,0.21,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.780122,36.241517,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/166281454,0,0.144,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.047192,30.291456,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/51640955,0,0.592,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.829645,34.69963,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/157093726,0,0.314,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.678467,27.498713,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/19453958,0,0.37,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.774244,28.113497,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/117040534,0.015,0.169,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.150924,25.715974,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/184882074,0,0.592,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.763855,32.137508,South Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/250291115,0,0.052,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.441675,33.901705,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/157718548,0,0.134,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.075072,26.919995,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/212231942,0,0.002,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.928947,29.629168,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/127745667,0,0.298,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.771961,28.101582,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/39967585,0,0.029,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.737053,30.137022,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/80861009,0,0.096,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.146663,30.324333,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/272704382,0,0.339,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.58949,30.397387,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/225554115,0,0.085,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.127897,30.364281,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/92027713,0,0.567,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.195733,25.453113,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/118596764,0,0.072,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-79.888611,32.68367,South Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/242590434,0.166,0.335,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.11544,30.315079,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/215777218,0,0.44,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.887712,29.729033,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/105067327,0,0.154,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.733872,26.023142,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/180354056,0,0.42,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.53537,33.855928,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/229831951,0,2.129,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.741145,36.144329,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/163132200,0,0.124,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.056703,26.888715,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/156733035,0,0.261,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.12774,30.364647,Florida,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/2816945,0,0.531,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.35906,37.940775,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/223970026,0,3.086,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-80.181404,32.568358,South Carolina,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/6448886,0,0.152,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.523705,30.30227,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/69550894,0,1.473,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.13064,30.364203,Florida,USA,H,GBIF,iNaturalist,2016,http://www.inaturalist.org/observations/3257569,0,0.504,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.151753,25.712362,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/138626349,0,0.524,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.574878,30.294365,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/237747116,0,0.2,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.05511,26.8837,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/83014975,0,0.282,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.094209,26.934219,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/106995576,0,0.736,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.686538,32.242378,South Carolina,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/18745310,0,0.233,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.916463,36.673006,Virginia,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/194562156,0,0.073,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.562505,27.282155,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/89661042,0,0.065,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.238677,29.714972,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/183887782,0.01,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.176413,30.353463,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/176132804,0,0.965,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.593124,30.273697,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/206772201,0,0.062,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.487027,30.314937,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/101467643,0,0.745,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.820891,36.363075,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/81848933,0.004,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.161634,30.359161,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/110096261,0,0.512,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.060592,34.652688,North Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/120338272,0.156,0.524,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.827688,34.693725,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/94518406,0,0.994,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.416512,30.301475,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/35848025,0,0.242,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.694101,27.739611,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/48303417,0.047,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.510366,33.882524,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/89665092,0,0.164,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.401985,31.091356,Georgia,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/137864718,0.087,0.401,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.843506,36.427455,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/205597995,0,0.323,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.63817,27.520113,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/155519447,0,0.422,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.160626,34.626475,North Carolina,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/272684281,0.009,4.115,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.977858,37.44118,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/235145214,0,0.624,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.310573,35.944619,North Carolina,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/61622661,0,1.081,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-83.065194,29.0973,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/140898904,0,4.131,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.462289,30.409718,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/47292975,0.123,0.016,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.366111,37.895135,Virginia,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/234973349,0,0.046,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.160155,34.62738,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/230207959,0,4.045,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.377563,37.92857,Virginia,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/286759283,0,2.324,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-85.153886,29.708383,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/26947251,0,0.532,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.047244,30.29142,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/48973078,0,0.598,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.644498,27.520554,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66621086,0,0.479,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.075333,34.68454,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/85616967,0,0.03,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-86.148651,30.32374,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/183097269,0,0.458,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.149372,25.719883,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/142511760,0,0.732,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.5663,30.299063,Alabama,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/78545522,0,0.647,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.589332,30.273395,Alabama,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/202871766,0,0.234,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.430655,31.014894,Georgia,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/17161686,0,1.13,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.151664,25.714872,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/210400700,0,0.523,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.704651,34.71254,North Carolina,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/84305619,0.243,0.197,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.957239,25.245645,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/216129382,0.457,3.074,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.159722,38.206535,Maryland,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/235580462,0,0.471,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.153545,26.458752,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/66917165,0.002,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.735332,36.07707,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/206524786,0,0.349,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.387044,25.115301,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/149381099,0.569,1.675,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.258804,25.350242,Florida,USA,H,GBIF,iNaturalist,2014,http://www.inaturalist.org/observations/1107188,0,0.318,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.2992,30.3483,Florida,USA,H,GBIF,LSU,2005,b9b44bd1-9671-4008-9d30-e315301b07be,0,0.162,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-88.4319,30.2053,Mississippi,USA,H,GBIF,LSU,2005,f5b254e8-543f-40d2-a20e-b51252c536ab,0,0.508,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.298,30.349,Florida,USA,H,GBIF,LSU,2005,3884e588-27a5-11e3-8d47-005056be0003,0,0.102,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.135,30.363,Florida,USA,H,GBIF,LSU,2005,4a00e3b6-27a5-11e3-8d47-005056be0003,0,0.521,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.156747,38.403557,Maryland,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/160173633,0,0.028,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-89.532217,30.19556,Louisiana,USA,H,GBIF,MO,1986,urn:catalog:MO:Tropicos:177292,0.073,0,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-76.88222,34.68805,North Carolina,USA,H,GBIF,MO,1998,urn:catalog:MO:Tropicos:1286601,0,0.463,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.74513,29.7209,Florida,USA,H,GBIF,MNHN,1986,http://coldb.mnhn.fr/catalognumber/mnhn/p/p03684323,0,0.342,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-84.9833,29.7256,Florida,USA,H,GBIF,USF,1959,E3794005-475A-4CBA-ADE7-ECA8253EAACC,0,0.461,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.7167,25.9667,Florida,USA,H,GBIF,USF,1965,4015C5E2-8066-4F46-AAA6-C3845F7143B6,0.033,1.008,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.8648,26.3859,Florida,USA,H,GBIF,USF,2016,A85EB6D0-1BE6-4A0F-8209-B2E0B3D62190,0.228,2.175,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.6979,25.9109,Florida,USA,H,GBIF,USF,1966,8749FC8D-C533-45B0-B0F4-87C35A5CCA16,0,0.768,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.9112,27.9651,Florida,USA,H,GBIF,USF,1970,90DD70F3-A084-4E60-BFCF-28009E57804D,7.3,8.006,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81,25.3333,Florida,USA,H,GBIF,USF,1964,60192574-0CDF-4863-B5AF-3C7040ED1B88,0.047,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.666,28.3181,Florida,USA,H,GBIF,USF,1966,C72A4D5C-6A20-497D-A6CD-DB1EE1725DD5,0.274,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.159,26.7056,Florida,USA,H,GBIF,USF,1967,4DC7FBB4-AFED-4985-A78F-6225C9B2483E,0,0.618,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.691,27.7153,Florida,USA,H,GBIF,USF,2012,1BEAC596-1907-448C-B17A-4608C5C2C900,0,0.411,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.0942,26.9342,Florida,USA,H,GBIF,USF,1980,A627C7B7-3FC5-4DB1-AB52-81D5D88633F3,0,0.734,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.8231,29.0315,Florida,USA,H,GBIF,USF,1982,A55B4C48-A075-4C0C-A1A2-C0CF7AC027D2,3.305,7.023,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.4458,27.8164,Florida,USA,H,GBIF,USF,1964,C906A53D-DD07-4B95-992E-3E25F1B1E8A2,0.421,1.022,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.644414,27.520531,Florida,USA,H,GBIF,UF,2006,1b283178-4eb2-4159-98bc-3e368105d35f,0,0.479,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.504833,27.831806,Florida,USA,H,GBIF,UF,2002,e802e2da-b192-4a3d-a739-cbe301a8c8b6,0.036,0,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-83.08528,29.1248,Florida,USA,H,GBIF,UF,2004,cae1709c-1a45-4f42-8ec3-eb54eebc6a86,0,2.921,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.3683,37.8958,Virginia,USA,H,GBIF,NY,2015,7a1eda12-2f3e-4877-9bac-793cd8b79ffc,0,0.036,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.37,31.05,Georgia,USA,H,GBIF,NY,1994,11520057-4668-4639-a5aa-4ea0b33998aa,3.524,4.403,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.3081,37.9664,Virginia,USA,H,GBIF,NY,2015,fae20b74-3bbe-495d-8acb-2b0f5501336a,0,0.034,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.820967,34.730083,North Carolina,USA,H,GBIF,NCU,1990,d7207004-0989-48f5-aaee-d298df799772,0,0.43,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.28,37.6136,Virginia,USA,H,GBIF,US,1951,http://n2t.net/ark:/65665/33584a5e4-8a1c-4ee3-a291-602f3bb27a24,0.036,3.433,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.2672,30.3225,Florida,USA,H,GBIF,LSU,2005,4906234a-27a5-11e3-8d47-005056be0003,0,0.722,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.5783,30.3961,Florida,USA,H,GBIF,LSU,2005,497d4ab0-27a5-11e3-8d47-005056be0003,0,0.362,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.9231,30.3897,Florida,USA,H,GBIF,LSU,2005,498d09d2-27a5-11e3-8d47-005056be0003,0.568,0.768,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.2777,37.2777,Virginia,USA,H,GBIF,WILLI,2014,381ca53a-8de4-47c0-a769-be2d106e5b18,2.58,4.861,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.606813,37.351017,Virginia,USA,H,GBIF,WILLI,1973,1d15370f-46b6-11e5-8c8a-cef45ef6b9ba,0,0.678,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.266369,29.76727,Florida,USA,H,GBIF,FSU,1971,urn:uuid:de2ed2ee-5a8d-48f7-862c-56ab8698bb26,0.206,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-83.08575,29.1269,Florida,USA,H,GBIF,UF,2004,498fe1fa-70ef-4247-9c86-9029c59a69ae,0,2.87,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.7433,27.3267,Florida,USA,H,GBIF,USF,1978,5922759D-D02D-47A2-82CF-01C241F33892,11.808,11.116,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-82.8696,27.9849,Florida,USA,H,GBIF,USF,1983,AE971913-B622-4B9E-BD4B-7D524FE50684,3.714,6.189,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.9155,26.5757,Florida,USA,H,GBIF,FTG,1932,2D1F45A1-BBC2-4802-9955-BE288D9F3F48,0.9,1.302,TRUE
+Vitis rotundifolia,updated,run10192026_1k,-80.6679,24.9844,Florida,USA,H,GBIF,FTG,1970,FEC8DCA2-F1BE-48C8-9AAA-2CA44B107A56,0.119,6.852,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.0063,25.0126,Florida,USA,H,GBIF,FTG,2005,7F461849-B3CD-4773-9073-8ED55D4109A3,38.657,39.322,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.36,30.42,Florida,USA,H,GBIF,UNA,2000,UNA00055543,0.064,0,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.18432,32.561528,South Carolina,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/270573679,0.237,0.905,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.217449,37.436473,Virginia,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/133138654,2.972,2.398,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.458136,32.344724,South Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/222635204,0,0.78,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-76.619987,34.705067,North Carolina,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/251597841,0,1.271,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-86.956857,30.450932,Florida,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/16754988,0.784,0.54,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.904067,36.635113,Virginia,USA,H,GBIF,ODU,1975,1da6cd5e-ba5e-4722-92e0-157f607f702b,0,0.009,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.660452,28.320918,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/84488653,0,0.34,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-80.686478,32.242458,South Carolina,USA,H,GBIF,iNaturalist,2018,https://www.inaturalist.org/observations/17636140,0,0.242,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.114217,34.667133,North Carolina,USA,H,GBIF,PEMB,2002,47b0fb94-4f58-4233-b93e-d7ac5e75740a,0,2.059,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.113417,34.666417,North Carolina,USA,H,GBIF,NCSM,2002,d508ca29-d8ef-11ea-a93b-06f21c000156,0.066,2.074,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-78.686555,33.81547,South Carolina,USA,H,GBIF,USCH,2017,9706e605-bd3e-4974-bb3a-91d6f587b919,0,0.156,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-81.234392,29.86933,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/219307527,3.049,3.388,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-77.962636,33.848502,North Carolina,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/180943175,0,0.518,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-87.582847,30.280185,Alabama,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/26212904,0,0.336,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-75.832715,36.389849,North Carolina,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/31845581,0,0.739,FALSE
+Vitis rotundifolia,updated,run10192026_1k,-90.065631,30.358251,Louisiana,USA,H,GBIF,CM,1928,D822CE16-495D-4003-A479-E881F33D419C,0,0.472,TRUE
+Vitis shuttleworthii,updated,run10022026_1k,-80.472288,27.901695,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/211750013,0,0.077,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-82.793886,29.05996,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/74998550,0,3.329,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.2303,25.670773,Florida,USA,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/252771821,2.64,3.159,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.403242,28.16987,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/268587165,17.442,17.463,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.170447,27.207163,Florida,USA,H,GBIF,iNaturalist,2020,https://www.inaturalist.org/observations/58098648,0,0.092,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.450297,27.865347,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/271556253,0,0.128,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.047417,26.533463,Florida,USA,H,GBIF,iNaturalist,2019,https://www.inaturalist.org/observations/26180012,0,0.76,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.446976,28.181105,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/175969192,13.585,13.467,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.524966,28.115758,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/168121367,4.385,4.569,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.1706,27.207103,Florida,USA,H,GBIF,iNaturalist,2022,https://www.inaturalist.org/observations/133262011,0,0.075,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.576451,28.074927,Florida,USA,H,GBIF,iNaturalist,2023,https://www.inaturalist.org/observations/175392070,0.324,0.201,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.536553,28.01098,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/87451932,0.067,0.179,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-82.9633,29.025,Florida,USA,H,GBIF,MO,2008,urn:catalog:MO:Tropicos:100796122,10.165,14.301,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-81.083333,25.116667,Florida,USA,H,GBIF,MO,1912,urn:catalog:MO:Tropicos:103586555,0.032,0.588,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.4649,27.8904,Florida,USA,H,GBIF,US,2021,http://n2t.net/ark:/65665/33f8a4066-1eb1-410d-abac-504a5d885542,0,0.004,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.4044,27.7732,Florida,USA,H,GBIF,US,2021,http://n2t.net/ark:/65665/3d61e1727-0a37-434a-9b38-d7591e8ad681,0,0.182,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.8614,24.7606,Florida,USA,H,GBIF,US,2012,http://n2t.net/ark:/65665/3432878f9-6501-4fef-9539-13c181f39a48,4.008,4.791,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.0942,26.9342,Florida,USA,H,GBIF,USF,1957,07BCFA7A-8AD1-42B0-AE5A-62876B4001EA,0,0.734,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.5339,28.01,Florida,USA,H,GBIF,USF,2002,0E42B06F-2F9F-451F-80CB-AD46877CF862,0.043,0.003,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.596,28.5331,Florida,USA,H,GBIF,USF,2011,EF008F46-551A-411F-B23A-DCF33CFF1C26,0,0.848,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-80.1367,25.9172,Florida,USA,H,GBIF,USF,1975,8C95DF4F-838C-4F72-82E0-9427EA7ED3B6,0.08,0,TRUE
+Vitis shuttleworthii,updated,run10022026_1k,-80.4458,27.8164,Florida,USA,H,GBIF,USF,1978,7D330E15-8D09-40ED-BBFD-0399A5F00C32,0.421,1.022,FALSE
+Vitis shuttleworthii,updated,run10022026_1k,-81.9155,26.5757,Florida,USA,H,GBIF,FTG,1934,35AA325D-0F79-4973-AFBE-486335C0B249,0.9,1.302,TRUE
+Vitis simpsonii,updated,run10192026_1k,-80.24944,25.67666,Florida,USA,H,GBIF,NA,1940,urn:catalog:UConn:CONN:00172502,0.633,1.139,FALSE
+Vitis simpsonii,updated,run10192026_1k,-80.533499,27.997365,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/94239484,0.415,0.642,FALSE
+Vitis simpsonii,updated,run10192026_1k,-81.792711,26.710069,Florida,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/77815590,0,0.058,TRUE
+Vitis simpsonii,updated,run10192026_1k,-80.82968,28.936867,Florida,USA,H,GBIF,iNaturalist,2025,https://www.inaturalist.org/observations/268912494,0,0.013,FALSE
+Vitis simpsonii,updated,run10192026_1k,-82.496111,27.204167,Florida,USA,H,GBIF,MO,1997,urn:catalog:MO:Tropicos:103579071,0,0.145,FALSE
+Vitis simpsonii,updated,run10192026_1k,-84.983243,29.725768,Florida,USA,H,GBIF,MO,NA,urn:catalog:MO:Tropicos:1401153,0,0.455,FALSE
+Vitis simpsonii,updated,run10192026_1k,-80.4649,27.8904,Florida,USA,H,GBIF,US,2021,http://n2t.net/ark:/65665/3a06b96df-3532-4ab2-b595-2688966c7799,0,0.004,FALSE
+Vitis simpsonii,updated,run10192026_1k,-82.6908,27.7148,Florida,USA,H,GBIF,USF,2012,37C7FD81-FE11-4255-AF89-154A59437B6F,0,0.389,FALSE
+Vitis simpsonii,updated,run10192026_1k,-82.4961,27.2042,Florida,USA,H,GBIF,USF,1997,EE235342-0212-4293-B4F4-4E9EFEA8E2A9,0,0.143,FALSE
+Vitis simpsonii,updated,run10192026_1k,-80.504222,27.831667,Florida,USA,H,GBIF,UF,2002,a6208d4f-5e01-479e-a6e9-2dea2f8c1ef5,0.089,0,TRUE
+Vitis simpsonii,updated,run10192026_1k,-76.26605,37.26605,Virginia,USA,H,GBIF,WILLI,2014,723529d0-ee22-43c3-b5ed-4516a0d436d0,4.03,6.284,FALSE
+Vitis simpsonii,updated,run10192026_1k,-76.278533,37.278533,Virginia,USA,H,GBIF,WILLI,2014,6996cd5d-231e-4d36-83f6-8e3f40ffe643,2.486,4.765,FALSE
+Vitis simpsonii,updated,run10192026_1k,-80.1937,25.7743,Florida,USA,H,GBIF,USF,1980,AA21ADCF-7734-4377-AB84-801DC6067933,0,0.214,FALSE
+Vitis simpsonii,updated,run10192026_1k,-75.755185,36.169608,North Carolina,USA,H,GBIF,BAYLU,1970,8d530e9b-e1b2-4ab8-878e-9f007b77077b,0,0.593,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-63.22333,17.64267,Saba,BES,H,GBIF,NA,2016,https://data.biodiversitydata.nl/naturalis/specimen/L.4471618,0,0.682,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-96.165802,19.217335,Veracruz,MEX,H,GBIF,INECOL,1996,2361b43937965307f02561482e8666fb,0.006,0,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-96.373584,19.60065,Veracruz de ignacio de la llave,MEX,H,GBIF,INECOL,1992,51dc1aa04b4242862579741a4cce2cb4,0.436,0.479,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-95.095778,18.643476,Veracruz de ignacio de la llave,MEX,H,GBIF,INECOL,1965,d10189847b935cc325c473ede941d4a4,0,0.293,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-66.95981,18.489966,Isabela,PRI,H,GBIF,iNaturalist,2024,https://www.inaturalist.org/observations/256400106,0.22,0,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-86.433333,16.35,Islas de la Bahía,HND,H,GBIF,MO,1978,urn:catalog:MO:Tropicos:1412132,2.446,0.884,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-77.725,8.945833,San Blas,PAN,H,GBIF,MO,1966,urn:catalog:MO:Tropicos:981117,0.392,2.436,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-79.87083,9.16944,Canal Area,PAN,H,GBIF,MO,1934,urn:catalog:MO:Tropicos:101835729,1.104,0,TRUE
+Vitis tiliifolia,updated,run10222026_1k,-88.802222,16.099722,Toledo,BLZ,H,GBIF,MO,1980,urn:catalog:MO:Tropicos:2131003,0,0.329,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-79.85611,9.17166,Canal Area,PAN,H,GBIF,MO,1970,urn:catalog:MO:Tropicos:1423535,1.05,0,TRUE
+Vitis tiliifolia,updated,run10222026_1k,-79.854167,9.169445,Canal Area,PAN,H,GBIF,MO,1968,urn:catalog:MO:Tropicos:101676761,0.849,0,TRUE
+Vitis tiliifolia,updated,run10222026_1k,-83.666667,11.6,Atlántico Sur,NIC,H,GBIF,MO,1981,urn:catalog:MO:Tropicos:101827955,0,0.054,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-79.85194,9.16861,Canal Area,PAN,H,GBIF,MO,1970,urn:catalog:MO:Tropicos:1428545,0.813,0,TRUE
+Vitis tiliifolia,updated,run10222026_1k,-83.7,22.83,Pinar del Rio,CUB,H,GBIF,US,1993,http://n2t.net/ark:/65665/3c184befd-58ee-42a2-ba95-9a5f35da8096,2.461,3.154,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-95.095555,18.642778,Veracruz de ignacio de la llave,MEX,H,GBIF,INECOL,1965,c72639b41538614b4b7f7cfcde4d1e19,0,0.241,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-96.373333,19.6,Veracruz de ignacio de la llave,MEX,H,GBIF,INECOL,1992,854b56a5cf7fe05ea93f553f325964aa,0.506,0.485,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-87.133333,20.573611,Quintana roo,MEX,H,GBIF,CICY,1992,3158326830590d6114fc5bddf5e74ed0,0,0.217,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-93.119167,18.709444,Tabasco,MEX,H,GBIF,UJAT,1986,3d3ca6278cf6bdb8ba672160cf08c75b,29.775,29.681,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-85.73,10.76,Guanacaste,CRI,H,GBIF,Museo Nacional de Costa Rica (MNCR),1990,NA,5.5,5.875,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-84.9,9.76,Puntarenas,CRI,H,GBIF,Museo Nacional de Costa Rica (MNCR),1996,NA,0.64,2.875,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-84.15,9.38,Puntarenas,CRI,H,GBIF,Museo Nacional de Costa Rica (MNCR),1982,NA,0,0.307,FALSE
+Vitis tiliifolia,updated,run10222026_1k,-84.14,9.38,Puntarenas,CRI,H,GBIF,Museo Nacional de Costa Rica (MNCR),1982,NA,0,0.06,FALSE
+Vitis vulpina,updated,run10192026_1k,-75.982821,37.168678,Virginia,USA,H,GBIF,iNaturalist,2012,http://www.inaturalist.org/observations/114447,0,0.101,FALSE
+Vitis vulpina,updated,run10192026_1k,-80.181299,32.566341,South Carolina,USA,H,GBIF,iNaturalist,2017,https://www.inaturalist.org/observations/6448943,0,0.315,FALSE
+Vitis vulpina,updated,run10192026_1k,-76.42596,39.166058,Maryland,USA,H,GBIF,iNaturalist,2021,https://www.inaturalist.org/observations/99129338,3.175,3.419,FALSE
+Vitis vulpina,updated,run10192026_1k,-84.983243,29.725768,Florida,USA,H,GBIF,MO,NA,urn:catalog:MO:Tropicos:1412396,0,0.455,FALSE
+Vitis vulpina,updated,run10192026_1k,-77.2247,38.6447,Virginia,USA,H,GBIF,US,1995,http://n2t.net/ark:/65665/3f3ac3ec7-0569-42d4-839d-edf5781ff8ab,0.096,0.853,FALSE
+Vitis vulpina,updated,run10192026_1k,-77.2247,38.6478,Virginia,USA,H,GBIF,US,1995,http://n2t.net/ark:/65665/3e89ff848-798d-4622-a7b0-43da40a04e82,0.096,0.743,FALSE
+Vitis vulpina,updated,run10192026_1k,-77.2317,38.6415,Virginia,USA,H,GBIF,US,2014,http://n2t.net/ark:/65665/30de8e576-9784-440e-b3db-740fc3392afc,0,0.39,FALSE
+Vitis vulpina,updated,run10192026_1k,-80.19179,25.76168,Florida,USA,H,GBIF,MNHN,1877,http://coldb.mnhn.fr/catalognumber/mnhn/p/p03170024,0,0.428,FALSE
+Vitis vulpina,updated,run10192026_1k,-77.039198,38.790313,Maryland,USA,H,GBIF,VT,1984,d389c226-a618-4fd7-8503-fb9049774ed0,0,0.361,FALSE
+Vitis vulpina,updated,run10192026_1k,-75.352349,39.848645,Pennsylvania,USA,H,GBIF,CM,1920,A7096683-32CA-43FA-A29D-E3F3658B778D,0,0.217,TRUE
+Vitis vulpina,updated,run10192026_1k,-75.11962,39.925946,New Jersey,USA,H,GBIF,PH,1879,2d3bae14-cabf-477b-95ed-2f3183721548,0,0.377,TRUE
+Vitis vulpina,updated,run10192026_1k,-75.530479,39.540668,New Jersey,USA,H,GBIF,PH,1933,f99dc83d-57c0-4551-8dfd-57cb8e4c4c73,0,1.3,TRUE
+Vitis vulpina,updated,run10192026_1k,-77.810833,34.207778,North Carolina,USA,H,GBIF,NCU,1973,5a999c88-de14-442b-8b22-5a5bfb9608c2,0,1.461,FALSE
+Vitis vulpina,updated,run10192026_1k,-79.0728,33.3528,South Carolina,USA,H,GBIF,USCH,1998,5c6e5b38-ff6d-11e2-9beb-001c23ce290f,7.175,7.268,FALSE
+Vitis vulpina,updated,run10192026_1k,-76.76374,37.205888,Virginia,USA,H,GBIF,WILLI,1969,1d66b9bd-46b6-11e5-8c8a-cef45ef6b9ba,0,0.673,FALSE
+Vitis vulpina,updated,run10192026_1k,-77.21428,37.304293,Virginia,USA,H,GBIF,WILLI,1949,1ff4d141-46b6-11e5-8c8a-cef45ef6b9ba,0,0.368,FALSE
+Vitis vulpina,updated,run10192026_1k,-75.923515,36.588489,Virginia,USA,H,GBIF,WILLI,1950,20178e67-46b6-11e5-8c8a-cef45ef6b9ba,0,1.604,FALSE
+Vitis vulpina,updated,run10192026_1k,-77.13986,38.364252,Virginia,USA,H,GBIF,WILLI,1983,2022baac-46b6-11e5-8c8a-cef45ef6b9ba,0,0.07,FALSE
+Vitis vulpina,updated,run10192026_1k,-76.964411,37.267201,Virginia,USA,H,GBIF,WILLI,1950,2021ba4e-46b6-11e5-8c8a-cef45ef6b9ba,0,1.203,TRUE
+Vitis vulpina,updated,run10192026_1k,-77.114933,34.666067,North Carolina,USA,H,GBIF,PEMB,2001,382ecaaa-31f4-4fa1-9f25-f3c35c21573d,0,2.192,FALSE
+Vitis vulpina,updated,run10192026_1k,-76.10501,37.52137,Virginia,USA,H,GBIF,MNHN,1916,http://coldb.mnhn.fr/catalognumber/mnhn/p/p02343576,12.866,13.511,FALSE

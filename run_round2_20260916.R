@@ -38,6 +38,11 @@ if (!exists("overwrite")) overwrite <- FALSE
 # describes. Decision 2026-10-05. Every model of the published run passes the
 # rule; with the corrected taxonomy only V. rufotomentosa fails it (High STAUC).
 if (!exists("bufferOnInvalidModel")) bufferOnInvalidModel <- TRUE
+# oceanRuleKm: optional screen for points in open water, applied after the
+# state filter (R2/dataProcessing/oceanFilter.R). NULL = off, which is the
+# published method and the default. Set to 1 for the trial runs of 1 Dec 2026
+# (reviewer query of 25 Nov 2026); adoption is a team decision.
+if (!exists("oceanRuleKm")) oceanRuleKm <- NULL
 # Taxa with no record changes from the taxonomy review keep their published
 # results and are not re-run by default (taxonomyUpdateStatus$unchanged,
 # R2/summarize/aggregateRuns.R, loaded below by global.R). A taxon named
@@ -201,6 +206,26 @@ for (j in r3) {
         states = naStates
       )
     )
+  }
+
+  # Optional ocean rule (off unless oceanRuleKm is set; see the parameters above)
+  # The land layer is read for this step and released straight after it: left
+  # in the session it is carried into each of the eight variable-selection
+  # workers, and the V. rotundifolia trial run of 1 Dec 2026 ran out of memory.
+  if (!is.null(oceanRuleKm) && !inherits(sp1, "character") && nrow(sp1) > 0) {
+    oceanLand <- oceanLandLayer()
+    sp1 <- write_GPKG(
+      path = allPaths$spatialDataPath,
+      overwrite = TRUE,
+      function1 = applyOceanRule(
+        speciesPoints = sp1,
+        land = oceanLand,
+        maxKm = oceanRuleKm,
+        removedPath = file.path(allPaths$occurances, "oceanRemoved.csv")
+      )
+    )
+    rm(oceanLand)
+    invisible(gc())
   }
 
   # --- 2. Check for empty, missing, or invalid coordinates ---
