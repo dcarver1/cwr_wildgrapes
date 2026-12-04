@@ -60,11 +60,32 @@ kmToLand <- function(speciesPoints, land) {
   km
 }
 
+# Records the rule must keep: valid land localities that the shoreline dataset
+# places in water. Matched on sourceUniqueID; one row per record with the
+# reason, so the list is the documentation.
+#   Barro Colorado Island, Panama (two Missouri Botanical Garden specimens of
+#   V. tiliifolia, 1934 and 1970): the island lies in Gatun Lake, a freshwater
+#   reservoir on the Panama Canal. GSHHG level 1 maps the canal and the lake as
+#   sea and draws the island at 13.9 km2 (it is about 15.6 km2), which leaves
+#   both points 1.05 to 1.10 km "offshore". Natural Earth has them on land.
+#   Found in the trial of 1 Dec 2026 (work2026/geographyFilter/
+#   oceanRuleAssessment_20261201.md).
+oceanRuleExempt <- data.frame(
+  taxon = c("Vitis tiliifolia", "Vitis tiliifolia"),
+  sourceUniqueID = c("urn:catalog:MO:Tropicos:101835729", "urn:catalog:MO:Tropicos:1423535"),
+  reason = "Barro Colorado Island, Gatun Lake (Panama): on land; the shoreline dataset maps the lake as sea",
+  stringsAsFactors = FALSE
+)
+
 # drop points more than maxKm from land; the dropped points are written to
-# removedPath (always, so an empty file records that the rule ran)
-applyOceanRule <- function(speciesPoints, land, maxKm = 1, removedPath = NULL) {
+# removedPath (always, so an empty file records that the rule ran). Records
+# listed in `exempt` (sourceUniqueID) are kept whatever their distance.
+applyOceanRule <- function(speciesPoints, land, maxKm = 1, removedPath = NULL,
+                           exempt = oceanRuleExempt$sourceUniqueID) {
   km <- kmToLand(speciesPoints, land)
-  drop <- km > maxKm
+  id <- if ("sourceUniqueID" %in% names(speciesPoints)) speciesPoints$sourceUniqueID else rep(NA_character_, nrow(speciesPoints))
+  kept <- km > maxKm & !is.na(id) & id %in% exempt
+  drop <- km > maxKm & !kept
   if (!is.null(removedPath)) {
     removed <- sf::st_drop_geometry(speciesPoints[drop, ])
     xy <- sf::st_coordinates(speciesPoints[drop, ])
@@ -73,6 +94,7 @@ applyOceanRule <- function(speciesPoints, land, maxKm = 1, removedPath = NULL) {
     removed$kmToLand <- round(km[drop], 2)
     readr::write_csv(removed, removedPath)
   }
-  message(speciesPoints$taxon[1], ": ocean rule (", maxKm, " km) removed ", sum(drop), " of ", length(drop), " points")
+  message(speciesPoints$taxon[1], ": ocean rule (", maxKm, " km) removed ", sum(drop), " of ", length(drop), " points",
+          if (any(kept)) paste0("; ", sum(kept), " kept by exemption (", paste(round(km[kept], 2), collapse = ", "), " km)") else "")
   speciesPoints[!drop, ]
 }

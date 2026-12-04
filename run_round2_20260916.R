@@ -38,11 +38,14 @@ if (!exists("overwrite")) overwrite <- FALSE
 # describes. Decision 2026-10-05. Every model of the published run passes the
 # rule; with the corrected taxonomy only V. rufotomentosa fails it (High STAUC).
 if (!exists("bufferOnInvalidModel")) bufferOnInvalidModel <- TRUE
-# oceanRuleKm: optional screen for points in open water, applied after the
-# state filter (R2/dataProcessing/oceanFilter.R). NULL = off, which is the
-# published method and the default. Set to 1 for the trial runs of 1 Dec 2026
-# (reviewer query of 25 Nov 2026); adoption is a team decision.
-if (!exists("oceanRuleKm")) oceanRuleKm <- NULL
+# oceanRuleKm: screen for points in open water, applied after the state filter
+# (R2/dataProcessing/oceanFilter.R): mapped points more than this many km from
+# land are dropped. Not part of the published method. Tried on 1 Dec 2026 after
+# the reviewer's query of 25 Nov 2026 (trial runs with it set to 1, default
+# then NULL = off) and adopted on 4 Dec 2026, so the default is 1 from that
+# date; runs made before it had the rule off unless their run version says
+# "ocean". Preset `oceanRuleKm <- NULL` to run without it (published method).
+if (!exists("oceanRuleKm")) oceanRuleKm <- 1
 # Taxa with no record changes from the taxonomy review keep their published
 # results and are not re-run by default (taxonomyUpdateStatus$unchanged,
 # R2/summarize/aggregateRuns.R, loaded below by global.R). A taxon named

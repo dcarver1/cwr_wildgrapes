@@ -39,7 +39,8 @@ if [ "$#" -gt 0 ]; then
   exit 0
 fi
 
-runTaxon "Vitis bourgaeana" run12012026_base_1k ""
+# (rule off by name: the driver default became oceanRuleKm = 1 on 4 Dec 2026)
+runTaxon "Vitis bourgaeana" run12012026_base_1k "oceanRuleKm <- NULL;"
 for taxon in "Vitis munsoniana" "Vitis shuttleworthii" "Vitis simpsonii" "Vitis bourgaeana" \
              "Vitis labrusca" "Vitis cinerea" "Vitis vulpina" "Vitis aestivalis" "Vitis tiliifolia" \
              "Vitis riparia" "Vitis rotundifolia"; do

@@ -42,17 +42,39 @@ taxonomyUpdateStatus <- local({
     # changed with the final sheet edits (group A) and the 5 elevated taxa that
     # received a state range list (group B: baileyana, lincecumii, munsoniana,
     # rufotomentosa, simpsonii)
+    # (eight of the 17 are superseded by their ocean-rule runs, listed below:
+    # aestivalis, cinerea, labrusca, munsoniana, riparia, rotundifolia,
+    # simpsonii, vulpina)
     run10192026_1k = c(
-      "Vitis aestivalis", "Vitis aestivalis var. bicolor", "Vitis baileyana",
-      "Vitis cinerea", "Vitis cinerea var. cinerea", "Vitis cinerea var. tomentosa", "Vitis labrusca",
-      "Vitis lincecumii", "Vitis munsoniana", "Vitis popenoei", "Vitis riparia", "Vitis rotundifolia",
+      "Vitis aestivalis var. bicolor", "Vitis baileyana",
+      "Vitis cinerea var. cinerea", "Vitis cinerea var. tomentosa",
+      "Vitis lincecumii", "Vitis popenoei"),
+    # Ocean rule, adopted 2026-12-04 (reviewer query of 2026-11-25; trial and
+    # assessment of 2026-12-01/02, work2026/geographyFilter/
+    # oceanRuleAssessment_20261201.md): mapped points more than 1 km from land
+    # (GSHHG 2.3.7 full-resolution shoreline) are dropped after the state
+    # filter (R2/dataProcessing/oceanFilter.R; driver switch oceanRuleKm = 1).
+    # Every updated taxon with such a point takes its run with the rule on,
+    # made on model_data20261113.csv from the same records and seed as the run
+    # it supersedes (10 taxa, 63 points; records and record counts unchanged).
+    # Of the 40 gap taxa only V. bourgaeana has such points besides these; it is
+    # in the unchanged group and keeps its published values (its two seeded
+    # runs, with and without the rule, are identical), with the three points
+    # taken off its mapped points by buildAggregateRun().
+    #   supersedes run10192026_1k for eight taxa and run10022026_1k for
+    #   V. shuttleworthii
+    run12012026_ocean_1k = c(
+      "Vitis aestivalis", "Vitis cinerea", "Vitis labrusca", "Vitis munsoniana",
+      "Vitis riparia", "Vitis rotundifolia", "Vitis shuttleworthii",
       "Vitis simpsonii", "Vitis vulpina"),
-    # re-run 2026-10-22 on model_data20261022.csv after the reviewer asked for the
-    # California and Florida records of V. tiliifolia to be removed (it does not
-    # occur in the contiguous US; preprocessing/functions/reviewRemovals.R). Its
-    # 2026-10-19 run is superseded; every other taxon is fingerprint-identical
-    # between the two input files.
-    run10222026_1k = "Vitis tiliifolia",
+    #   V. tiliifolia: run of 2026-12-04 with the two Barro Colorado Island
+    #   records kept (oceanRuleExempt: valid land localities that the shoreline
+    #   dataset places in Gatun Lake); its trial run of 2026-12-01 had removed
+    #   them. Supersedes run10222026_1k (re-run 2026-10-22 on
+    #   model_data20261022.csv after the reviewer asked for the California and
+    #   Florida records of V. tiliifolia to be removed; it does not occur in the
+    #   contiguous US; preprocessing/functions/reviewRemovals.R).
+    run12042026_ocean_1k = "Vitis tiliifolia",
     # re-run 2026-11-13 on model_data20261113.csv after a co-author queried two
     # far-outlying V. berlandieri points (a Missouri Botanical Garden specimen
     # and a Baja California collection; reviewRemovals.R rule 2). Its
@@ -72,7 +94,8 @@ taxonomyUpdateStatus <- local({
     # unchanged; the 2026-10-19 run is superseded.
     run11152026_1k = "Vitis rufotomentosa",
     # re-run 2026-10-02 after the first sheet edits; records unchanged since
-    run10022026_1k = c("Vitis acerifolia", "Vitis shuttleworthii"),
+    # (V. shuttleworthii, also re-run that day, now takes its ocean-rule run)
+    run10022026_1k = "Vitis acerifolia",
     # round-2 draft run (2026-09-16) stands: records fingerprint-identical to
     # the current dataset, every record change reviewed
     run09162026_1k = c(

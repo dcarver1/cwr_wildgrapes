@@ -3,6 +3,13 @@
 Trial of 1 December 2026, for a decision by the project partners.
 All 11 trial runs are complete (*V. rotundifolia* was run on 2 December).
 
+**Outcome, 4 December 2026: the rule was adopted**, with the two Barro Colorado Island records kept, as recommended
+below. 63 points leave the maps in 11 taxa. *V. tiliifolia* was run again with the two records kept and reproduces
+its earlier result exactly, so three taxa change in the results table (*V. rotundifolia*, *V. shuttleworthii*,
+*V. labrusca*), each at the second decimal and none in category. *V. bourgaeana* keeps its published values and loses
+its three points from its map. The rest of this document is the assessment as written before the decision; the tables
+below show the trial runs, in which the *V. tiliifolia* run had removed the two island records.
+
 ## The question
 
 Some occurrence points sit in the sea (reviewer's email of 25 November). Should the

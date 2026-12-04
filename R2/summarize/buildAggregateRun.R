@@ -15,13 +15,25 @@
 # taxon is copied again only when its source run or the source files changed,
 # so the function is re-run after each batch of taxa is moved to `updated`.
 #
+# Ocean rule (adopted 2026-12-04, R2/dataProcessing/oceanFilter.R). An updated
+# taxon carries the rule through its own run. A taxon that keeps its published
+# result was not run with it, so the rule is applied here to the copy of its
+# mapped points (occurances/spatialData.gpkg): points more than `oceanRuleKm`
+# from land leave the aggregate folder and with it the maps, the points-in-
+# protected-areas tables and the buffer-size table. Scores are not recomputed;
+# the published values stand. occurances/oceanRemoved.csv lists what was
+# dropped (empty when nothing was) and marks the step as done. Of the published
+# taxa only V. bourgaeana has such points (3, none in its model; its two seeded
+# runs with and without the rule give identical results).
+#
 #   source("global.R"); buildAggregateRun()
 # (global.R sources every file under R2/, so this file must only define functions)
 ###
 buildAggregateRun <- function(aggregateRun = "runAggregate2026_1k",
                               publishedRun = "run08282025_1k",
                               status = taxonomyUpdateStatus,
-                              dir1 = "data/Vitis") {
+                              dir1 = "data/Vitis",
+                              oceanRuleKm = 1) {
   gapSpecies <- readr::read_csv("data/New World Vitis.csv", col_types = readr::cols(.default = "c"), show_col_types = FALSE) |>
     dplyr::filter(`Include in gap analysis?` == "Y") |> dplyr::pull(`Scientific Name`) |> sort()
   newest <- function(d) {
@@ -36,6 +48,8 @@ buildAggregateRun <- function(aggregateRun = "runAggregate2026_1k",
   htmlDir <- file.path(dir1, "speciesSummaryHTML", aggregateRun)
   dir.create(file.path(dir1, aggregateRun), recursive = TRUE, showWarnings = FALSE)
   dir.create(htmlDir, recursive = TRUE, showWarnings = FALSE)
+
+  oceanLand <- NULL   # read once, and only when a taxon still needs the rule
 
   out <- purrr::map_dfr(gapSpecies, function(j) {
     st <- dplyr::case_when(j %in% status$updated ~ "updated", j %in% status$unchanged ~ "unchanged", TRUE ~ "pending")
@@ -59,9 +73,33 @@ buildAggregateRun <- function(aggregateRun = "runAggregate2026_1k",
     } else {
       row$copied <- was$copied
     }
+    # ocean rule on the mapped points of a taxon that keeps its published result
+    pointsFile <- file.path(dst, "occurances/spatialData.gpkg")
+    removedFile <- file.path(dst, "occurances/oceanRemoved.csv")
+    if (st != "updated" && !is.null(oceanRuleKm) && file.exists(pointsFile) && !file.exists(removedFile)) {
+      if (is.null(oceanLand)) oceanLand <<- oceanLandLayer()
+      pts <- sf::st_read(pointsFile, quiet = TRUE)
+      kept <- applyOceanRule(speciesPoints = pts, land = oceanLand, maxKm = oceanRuleKm, removedPath = removedFile)
+      if (nrow(kept) < nrow(pts)) {
+        sf::st_write(kept, pointsFile, layer = "spatialData", delete_dsn = TRUE, quiet = TRUE)
+        message(j, ": ", nrow(pts) - nrow(kept), " mapped points more than ", oceanRuleKm, " km from land taken out of the aggregate copy")
+      }
+    }
+    # points the rule removed: from the taxon's own run (updated) or the step above
+    row$oceanRemoved <- if (file.exists(removedFile)) {
+      nrow(readr::read_csv(removedFile, show_col_types = FALSE, col_types = readr::cols(.default = "c")))
+    } else NA_integer_
+
     # the summary document, also when it turned up after the folder was copied
     h <- htmlOf(j, run); hOut <- file.path(htmlDir, paste0(j, "_Summary_", aggregateRun, ".html"))
     if (!is.na(h) && (!current || !file.exists(hOut))) file.copy(h, hOut, overwrite = TRUE, copy.date = TRUE)
+    # a published document is not rendered again: the points the step above removed
+    # are taken off its maps in the copy (utilities/removeMapPointsFromSummary.py,
+    # which leaves a document it has already edited as it is)
+    if (st != "updated" && isTRUE(row$oceanRemoved > 0) && file.exists(hOut)) {
+      done <- system2("python3", c("-I", "utilities/removeMapPointsFromSummary.py", shQuote(hOut), shQuote(removedFile)))
+      if (done != 0) stop(j, ": could not take the removed points off the summary document")
+    }
     row$hasScores <- file.exists(file.path(dst, "gap_analysis/fcs_combined.csv"))
     row$hasSummaryDoc <- file.exists(file.path(htmlDir, paste0(j, "_Summary_", aggregateRun, ".html")))
     row

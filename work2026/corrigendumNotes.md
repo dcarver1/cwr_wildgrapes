@@ -238,3 +238,44 @@ paper's methods text has to say differently.
   `work2026/geographyFilter/oceanRuleAssessment_20261201.md` (workbook `oceanRuleEffect_20261201.xlsx`). Both versions
   of the 11 taxa are kept so either can be built. The rebuild of the aggregate, packages, status note and website
   waits for that decision.
+
+## 2026-12-04: ocean rule adopted; mapped points more than 1 km from land are dropped
+
+- **What changed.** The rule tried on 1 and 2 Dec (entry above) is adopted (project decision 2026-12-04): after the
+  state filter, a mapped point more than 1 km (geodesic) from the nearest land of the GSHHG 2.3.7 full-resolution
+  shoreline (Wessel and Smith 1996) is dropped (`R2/dataProcessing/oceanFilter.R`; driver default `oceanRuleKm = 1`
+  from this date, `NULL` reproduces the published method). Like the state filter, it acts on the mapped points, not
+  on the record counts, so record counts and SRS ex situ cannot change. 63 points leave the maps, in 11 taxa:
+  V. rotundifolia 37, V. shuttleworthii 6, V. tiliifolia 4, V. aestivalis 3, V. bourgaeana 3, V. vulpina 3,
+  V. labrusca 2, V. simpsonii 2, V. cinerea 1, V. munsoniana 1, V. riparia 1. None is a germplasm accession. Two were
+  used by a model (V. rotundifolia, iNaturalist observations 11 and 13 km from shore in Lake Pontchartrain); the
+  other 61 fall outside the climate rasters. The remaining 29 gap taxa have no such point.
+- **One exemption.** Two Missouri Botanical Garden specimens of V. tiliifolia from Barro Colorado Island, Panama
+  (1934, 1970) are kept: the island lies in Gatun Lake, which the shoreline dataset maps as sea and which leaves the
+  points 1.05 and 1.10 km "offshore". The exemption is a list of record identifiers with the reason
+  (`oceanRuleExempt` in the same file).
+- **Runs.** The nine updated taxa other than V. tiliifolia take their trial runs (run12012026_ocean_1k, same records
+  and seed as the runs they supersede: run10192026_1k for eight, run10022026_1k for V. shuttleworthii). V. tiliifolia
+  was run again with the exemption (run12042026_ocean_1k); it reproduces its 22 Oct result in every score and raster
+  and differs only in the four mapped points dropped. V. bourgaeana is in the unchanged group and keeps its published
+  values (its seeded runs with and without the rule, run12012026_base_1k and run12012026_ocean_1k, are identical);
+  its three points are taken off the copy of its mapped points in the aggregate folder and off the maps of its
+  summary document (`buildAggregateRun()`, `utilities/removeMapPointsFromSummary.py`), nothing else in its
+  published material is touched.
+- **Effect.** No priority category changes. Three taxa change in the results table, all at the second decimal:
+  V. rotundifolia FCSex 16.96 to 16.95, FCSin 39.31 to 39.29, FCSc mean 28.13 to 28.12 (predicted range 651,964 to
+  654,631 km2; 17 ecoregions, 8 with germplasm, as before); V. shuttleworthii FCSin 45.46 to 45.43, FCSc mean 22.94
+  to 22.92; V. labrusca FCSex 10.89 to 10.90, FCSin 38.04 to 38.05, FCSc mean 24.47 to 24.47. In the last two the
+  modelled points are the same with and without the rule: the change is the background sample, which shifts when the
+  point set changes (entry above; `~/work/sdm_gapAnalysis/docs/method_tests.md`, finding 7). The other eight taxa,
+  V. tiliifolia included, are identical to their previous results.
+- **Methods text affected.** The range-filter sentence gains the rule and its data source: occurrence points more
+  than 1 km from land (GSHHG full-resolution shoreline, version 2.3.7; Wessel and Smith 1996) were removed, apart
+  from two records on an island in a freshwater reservoir that the shoreline data map as sea. Reference to add:
+  Wessel P, Smith WHF (1996) A global, self-consistent, hierarchical, high-resolution shoreline database. Journal of
+  Geophysical Research 101: 8741-8743.
+- **Rebuilt.** Aggregate folder, combined table (`gapAnalysisSummary_combined_20261204.csv`), all-taxa layers,
+  five-size buffer table (12 taxa recomputed: these 11 and V. berlandieri, whose table rows still came from its
+  13 Nov run), SI and figure packages of 4 Dec 2026, team status note of 4 Dec, and the website documents of the 11
+  taxa and the two all-taxa pages. This build is also the first package to carry the V. berlandieri state range list
+  (entry of 2026-12-01).
